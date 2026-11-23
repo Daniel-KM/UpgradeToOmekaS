@@ -1,7 +1,7 @@
 3DH	2.0
 1972	1.0
 AgileBase	2.0.0
-DRE	2.50.1
+DRE	2.52.0
 Ahp	0.5.2
 Aidph	1.0.0-beta
 AjaxCreate	0.1
@@ -32,7 +32,7 @@ Clarity	0.1
 Registry	0.0.1
 GmuCml	1.0.4
 CollectingTheseTimesSpoke	0.1
-Condorcet	3.4.6
+Condorcet	3.4.7-condornum
 Constellations	1.0.1
 Cozy	1.6.3
 Cumulus	1.5.2-cumulus
@@ -68,7 +68,7 @@ Ija	2.1.0
 IngloriousArtist	1.0
 Interviews	0.0.0
 Istanbul	1.0.0-beta
-IWAC	2.33.1
+IWAC	2.38.2
 JDC	0.0.2
 Ajotpy	1.0
 JA2	3.4.4
@@ -88,7 +88,7 @@ Nebraskaland	1.0
 IIP	1.1.0
 ObjetsPol	0.1.6
 Starterkit	0.0.0
-omekalia	1.1.0
+omekalia	1.1.1
 Onthesegrounds	0.1
 Papers	1.4.5
 Pwd	1.1
@@ -110,6 +110,7 @@ Saclay	3.3.0.4
 AgileSimplifiedBase	2.0.0
 SlaveryImages	0.0.1
 Speakout	3.3.0
+Sporthistorisch	0.4.1
 Still	1.8.1
 Storybooth	1.2.0
 CenterrowTaep	1.4.0
