@@ -70,6 +70,9 @@ $options = [
     // Filter false addons (students testing, etc.). See file excluded_urls.txt.
     'filterFalseAddons' => true,
     'excludedUrlsPath' => $datapath . 'excluded_urls.txt',
+    // Urls that are never removed as duplicates, for example a repository
+    // with the same version than the original one, but used for development.
+    'keptUrlsPath' => $datapath . 'kept_urls.txt',
     // Cache invalid urls per type to avoid re-checking them.
     // Each type has its own cache file (e.g., invalid_urls_module.txt).
     'cacheInvalidUrls' => true,
@@ -770,6 +773,13 @@ class UpdateDataExtensions
             }
         }
 
+        // Existing entries by repository, since the key may change.
+        $existingByRepo = [];
+        foreach ($output as $entry) {
+            $existingByRepo[strtolower(($entry['owner'] ?? '') . '/' . ($entry['repo'] ?? ''))] = $entry;
+        }
+
+        $keys = [];
         foreach ($rows as $row) {
             $name = $get($row, 'Name');
             if ($name === '') {
@@ -803,11 +813,13 @@ class UpdateDataExtensions
             $registered = $get($row, 'Creation date');
 
             $key = $name;
-            if (isset($output[$key]) && ($output[$key]['owner'] ?? '') !== '' && $owner !== '' && $output[$key]['owner'] !== $owner) {
+            if (isset($keys[$key]) && ($output[$key]['owner'] ?? '') !== '' && $owner !== '' && $output[$key]['owner'] !== $owner) {
                 $key = $name . '_' . $owner;
             }
 
-            $existingEntry = $output[$key] ?? null;
+            $existingEntry = $owner !== ''
+                ? ($existingByRepo[strtolower($owner . '/' . $repo)] ?? null)
+                : ($output[$key] ?? null);
             $versions = is_array($existingEntry['versions'] ?? null) ? $existingEntry['versions'] : [];
 
             $addonId = (int) ($existingEntry['id'] ?? 0);
@@ -919,6 +931,7 @@ class UpdateDataExtensions
 
             uksort($versions, 'version_compare');
 
+            $keys[$key] = true;
             $output[$key] = [
                 'dirname' => $dirName,
                 'id' => $addonId,
@@ -939,6 +952,8 @@ class UpdateDataExtensions
             }
         }
 
+        // Remove the addons that are no more in the csv file.
+        $output = array_intersect_key($output, $keys);
         ksort($output);
 
         if ($this->options['debug'] && !$this->options['debugOutput']) {
@@ -2003,6 +2018,10 @@ class UpdateDataExtensions
         // Because the addons are ordered as we want (see option "order"), the
         // previous row is always kept when duplicate.
 
+        $keptUrls = !empty($this->options['keptUrlsPath']) && file_exists($this->options['keptUrlsPath'])
+            ? array_flip(array_filter(array_map('trim', explode("\n", file_get_contents($this->options['keptUrlsPath'])))))
+            : [];
+
         $duplicates = 0;
         $unidentifiedForks = 0;
         $updatedForks = 0;
@@ -2029,7 +2048,9 @@ class UpdateDataExtensions
             $version = $addon[$headers['Last version']] ?? '';
             $forkSource = $addon[$headers['Fork source']] ?? '';
 
-            if ($name !== '' && $name === $previousName) {
+            if ($name !== '' && $name === $previousName && isset($keptUrls[$url])) {
+                $this->log(sprintf('Duplicate kept (listed): %1$s (%2$s)', $name, $url));
+            } elseif ($name !== '' && $name === $previousName) {
                 // A fork is kept when it has a newer version or enough own
                 // commits, else it is a simple copy or a minor change.
                 $forkCommits = $forkSource === '' ? '' : (string) ($addon[$headers['Fork commits']] ?? '');
