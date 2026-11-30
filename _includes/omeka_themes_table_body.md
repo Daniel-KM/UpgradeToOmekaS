@@ -34,6 +34,7 @@
         <td>
         {% unless addon['Name'] == nil %}
             <a href="{{ addon['Url'] }}" class="link addon-link">{{ addon['Name'] }}</a>
+            <span class="addon-repo" hidden>{{ addon['Url'] | split: '/' | last }} {{ addon['Directory name'] }}</span>
             {%- if addon['Fork source'] and addon['Fork source'] != '' -%}
                 {%- assign fork_account = addon['Url'] | remove: 'https://github.com/' | remove: 'https://gitlab.com/' | split: '/' | first -%}
                 <span class="addon-status">{{ t_fork }} ({{ fork_account }})</span>
