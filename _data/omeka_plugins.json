@@ -2341,30 +2341,6 @@
     },
     "Blocks": {
         "dirname": "Blocks",
-        "id": 980969900,
-        "latest_version": "2.3",
-        "owner": "Daniel-KM",
-        "registered": "2020-08-16T06:22:06.300Z",
-        "releases_checked": "2020-08-16T06:22:06.300Z",
-        "repo": "Omeka-plugin-Blocks",
-        "type": "classic_plugin",
-        "versions": {
-            "2.3": {
-                "addon_id": 980969900,
-                "asset_id": 735418496,
-                "asset_name": "2.3.zip",
-                "created": "",
-                "download_url": "https://github.com/Daniel-KM/Omeka-plugin-Blocks/archive/refs/tags/2.3.zip",
-                "downloads": 0,
-                "id": 3437882133,
-                "omeka_version_constraint": "",
-                "tag_name": "2.3",
-                "version": "2.3"
-            }
-        }
-    },
-    "Blocks_omeka": {
-        "dirname": "Blocks",
         "id": 1619762662,
         "latest_version": "0.3",
         "owner": "omeka",
@@ -2384,6 +2360,30 @@
                 "omeka_version_constraint": "",
                 "tag_name": "0.3",
                 "version": "0.3"
+            }
+        }
+    },
+    "Blocks_Daniel-KM": {
+        "dirname": "Blocks",
+        "id": 980969900,
+        "latest_version": "2.3",
+        "owner": "Daniel-KM",
+        "registered": "2020-08-16T06:22:06.300Z",
+        "releases_checked": "2020-08-16T06:22:06.300Z",
+        "repo": "Omeka-plugin-Blocks",
+        "type": "classic_plugin",
+        "versions": {
+            "2.3": {
+                "addon_id": 980969900,
+                "asset_id": 735418496,
+                "asset_name": "2.3.zip",
+                "created": "",
+                "download_url": "https://github.com/Daniel-KM/Omeka-plugin-Blocks/archive/refs/tags/2.3.zip",
+                "downloads": 0,
+                "id": 3437882133,
+                "omeka_version_constraint": "",
+                "tag_name": "2.3",
+                "version": "2.3"
             }
         }
     },
@@ -3865,30 +3865,6 @@
     },
     "CSVExport": {
         "dirname": "CSVExport",
-        "id": 3545443629,
-        "latest_version": "1.3",
-        "owner": "Daniel-KM",
-        "registered": "2020-08-16T06:22:06.350Z",
-        "releases_checked": "2020-08-16T06:22:06.350Z",
-        "repo": "Omeka-plugin-CSVExport",
-        "type": "classic_plugin",
-        "versions": {
-            "1.3": {
-                "addon_id": 3545443629,
-                "asset_id": 2549726227,
-                "asset_name": "1.3.zip",
-                "created": "",
-                "download_url": "https://github.com/Daniel-KM/Omeka-plugin-CSVExport/archive/refs/tags/1.3.zip",
-                "downloads": 0,
-                "id": 3580387123,
-                "omeka_version_constraint": "",
-                "tag_name": "1.3",
-                "version": "1.3"
-            }
-        }
-    },
-    "CSVExport_adehner": {
-        "dirname": "CSVExport",
         "id": 3335921209,
         "latest_version": "1.1",
         "owner": "adehner",
@@ -3908,6 +3884,30 @@
                 "omeka_version_constraint": "",
                 "tag_name": "1.1",
                 "version": "1.1"
+            }
+        }
+    },
+    "CSVExport_Daniel-KM": {
+        "dirname": "CSVExport",
+        "id": 3545443629,
+        "latest_version": "1.3",
+        "owner": "Daniel-KM",
+        "registered": "2020-08-16T06:22:06.350Z",
+        "releases_checked": "2020-08-16T06:22:06.350Z",
+        "repo": "Omeka-plugin-CSVExport",
+        "type": "classic_plugin",
+        "versions": {
+            "1.3": {
+                "addon_id": 3545443629,
+                "asset_id": 2549726227,
+                "asset_name": "1.3.zip",
+                "created": "",
+                "download_url": "https://github.com/Daniel-KM/Omeka-plugin-CSVExport/archive/refs/tags/1.3.zip",
+                "downloads": 0,
+                "id": 3580387123,
+                "omeka_version_constraint": "",
+                "tag_name": "1.3",
+                "version": "1.3"
             }
         }
     },
@@ -6169,6 +6169,17 @@
     },
     "CreativeCommonsChooser": {
         "dirname": "CreativeCommonsChooser",
+        "id": 3055087940,
+        "latest_version": "",
+        "owner": "zerocrates",
+        "registered": "2015-01-06T22:25:18Z",
+        "releases_checked": "",
+        "repo": "CreativeCommonsChooser",
+        "type": "classic_plugin",
+        "versions": []
+    },
+    "CreativeCommonsChooser_Daniel-KM": {
+        "dirname": "CreativeCommonsChooser",
         "id": 4086464145,
         "latest_version": "2.3.1",
         "owner": "Daniel-KM",
@@ -6202,17 +6213,6 @@
                 "version": "2.3.1"
             }
         }
-    },
-    "CreativeCommonsChooser_zerocrates": {
-        "dirname": "CreativeCommonsChooser",
-        "id": 3055087940,
-        "latest_version": "",
-        "owner": "zerocrates",
-        "registered": "2015-01-06T22:25:18Z",
-        "releases_checked": "",
-        "repo": "CreativeCommonsChooser",
-        "type": "classic_plugin",
-        "versions": []
     },
     "CrowdEd": {
         "dirname": "CrowdEd",
@@ -9001,10 +9001,10 @@
     "Embed Codes": {
         "dirname": "EmbedCodes",
         "id": 4019519975,
-        "latest_version": "1.0",
+        "latest_version": "1.1",
         "owner": "omeka",
         "registered": "2012-09-04T21:15:49Z",
-        "releases_checked": "2021-09-09T20:37:33Z",
+        "releases_checked": "2026-11-25T19:24:46Z",
         "repo": "plugin-EmbedCodes",
         "type": "classic_plugin",
         "versions": {
@@ -9014,11 +9014,23 @@
                 "asset_name": "EmbedCodes-1.0.zip",
                 "created": "2013-06-19T16:50:54Z",
                 "download_url": "https://github.com/omeka/plugin-EmbedCodes/releases/download/v1.0/EmbedCodes-1.0.zip",
-                "downloads": 2048,
+                "downloads": 2058,
                 "id": 4057648239,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "2.0",
                 "tag_name": "v1.0",
                 "version": "1.0"
+            },
+            "1.1": {
+                "addon_id": 4019519975,
+                "asset_id": 1952296188,
+                "asset_name": "EmbedCodes-1.1.zip",
+                "created": "2026-11-25T19:24:43Z",
+                "download_url": "https://github.com/omeka/plugin-EmbedCodes/releases/download/v1.1/EmbedCodes-1.1.zip",
+                "downloads": 7,
+                "id": 2262695161,
+                "omeka_version_constraint": "",
+                "tag_name": "v1.1",
+                "version": "1.1"
             }
         }
     },
@@ -15106,6 +15118,78 @@
     },
     "Locale Switcher": {
         "dirname": "LocaleSwitcher",
+        "id": 3204667316,
+        "latest_version": "0.2.1",
+        "owner": "biblibre",
+        "registered": "2017-06-05T14:15:22Z",
+        "releases_checked": "2018-07-10T09:35:41Z",
+        "repo": "omeka-plugin-LocaleSwitcher",
+        "type": "classic_plugin",
+        "versions": {
+            "0.1": {
+                "addon_id": 3204667316,
+                "asset_id": 1954766384,
+                "asset_name": "LocaleSwitcher-0.1.zip",
+                "created": "2017-06-06T10:28:28Z",
+                "download_url": "https://github.com/biblibre/omeka-plugin-LocaleSwitcher/releases/download/v0.1/LocaleSwitcher-0.1.zip",
+                "downloads": 5,
+                "id": 2112522838,
+                "omeka_version_constraint": "2.0",
+                "tag_name": "v0.1",
+                "version": "0.1"
+            },
+            "0.1.1": {
+                "addon_id": 3204667316,
+                "asset_id": 3127339156,
+                "asset_name": "LocaleSwitcher-0.1.1.zip",
+                "created": "2017-06-07T07:24:55Z",
+                "download_url": "https://github.com/biblibre/omeka-plugin-LocaleSwitcher/releases/download/v0.1.1/LocaleSwitcher-0.1.1.zip",
+                "downloads": 6,
+                "id": 4203542255,
+                "omeka_version_constraint": "2.0",
+                "tag_name": "v0.1.1",
+                "version": "0.1.1"
+            },
+            "0.1.2": {
+                "addon_id": 3204667316,
+                "asset_id": 261160892,
+                "asset_name": "LocaleSwitcher-0.1.2.zip",
+                "created": "2017-06-20T08:15:11Z",
+                "download_url": "https://github.com/biblibre/omeka-plugin-LocaleSwitcher/releases/download/v0.1.2/LocaleSwitcher-0.1.2.zip",
+                "downloads": 11,
+                "id": 1669703509,
+                "omeka_version_constraint": "2.0",
+                "tag_name": "v0.1.2",
+                "version": "0.1.2"
+            },
+            "0.2.0": {
+                "addon_id": 3204667316,
+                "asset_id": 1395456521,
+                "asset_name": "LocaleSwitcher-0.2.0.zip",
+                "created": "2017-08-28T09:51:59Z",
+                "download_url": "https://github.com/biblibre/omeka-plugin-LocaleSwitcher/releases/download/v0.2.0/LocaleSwitcher-0.2.0.zip",
+                "downloads": 34,
+                "id": 2412607520,
+                "omeka_version_constraint": "2.0",
+                "tag_name": "v0.2.0",
+                "version": "0.2.0"
+            },
+            "0.2.1": {
+                "addon_id": 3204667316,
+                "asset_id": 2303817006,
+                "asset_name": "LocaleSwitcher-0.2.1.zip",
+                "created": "2017-08-28T09:52:09Z",
+                "download_url": "https://github.com/biblibre/omeka-plugin-LocaleSwitcher/releases/download/v0.2.1/LocaleSwitcher-0.2.1.zip",
+                "downloads": 1809,
+                "id": 4174006454,
+                "omeka_version_constraint": "",
+                "tag_name": "v0.2.1",
+                "version": "0.2.1"
+            }
+        }
+    },
+    "Locale Switcher_Daniel-KM": {
+        "dirname": "LocaleSwitcher",
         "id": 328984492,
         "latest_version": "0.3.0",
         "owner": "Daniel-KM",
@@ -15188,78 +15272,6 @@
             }
         }
     },
-    "Locale Switcher_biblibre": {
-        "dirname": "LocaleSwitcher",
-        "id": 3204667316,
-        "latest_version": "0.2.1",
-        "owner": "biblibre",
-        "registered": "2017-06-05T14:15:22Z",
-        "releases_checked": "2018-07-10T09:35:41Z",
-        "repo": "omeka-plugin-LocaleSwitcher",
-        "type": "classic_plugin",
-        "versions": {
-            "0.1": {
-                "addon_id": 3204667316,
-                "asset_id": 1954766384,
-                "asset_name": "LocaleSwitcher-0.1.zip",
-                "created": "2017-06-06T10:28:28Z",
-                "download_url": "https://github.com/biblibre/omeka-plugin-LocaleSwitcher/releases/download/v0.1/LocaleSwitcher-0.1.zip",
-                "downloads": 5,
-                "id": 2112522838,
-                "omeka_version_constraint": "2.0",
-                "tag_name": "v0.1",
-                "version": "0.1"
-            },
-            "0.1.1": {
-                "addon_id": 3204667316,
-                "asset_id": 3127339156,
-                "asset_name": "LocaleSwitcher-0.1.1.zip",
-                "created": "2017-06-07T07:24:55Z",
-                "download_url": "https://github.com/biblibre/omeka-plugin-LocaleSwitcher/releases/download/v0.1.1/LocaleSwitcher-0.1.1.zip",
-                "downloads": 6,
-                "id": 4203542255,
-                "omeka_version_constraint": "2.0",
-                "tag_name": "v0.1.1",
-                "version": "0.1.1"
-            },
-            "0.1.2": {
-                "addon_id": 3204667316,
-                "asset_id": 261160892,
-                "asset_name": "LocaleSwitcher-0.1.2.zip",
-                "created": "2017-06-20T08:15:11Z",
-                "download_url": "https://github.com/biblibre/omeka-plugin-LocaleSwitcher/releases/download/v0.1.2/LocaleSwitcher-0.1.2.zip",
-                "downloads": 11,
-                "id": 1669703509,
-                "omeka_version_constraint": "2.0",
-                "tag_name": "v0.1.2",
-                "version": "0.1.2"
-            },
-            "0.2.0": {
-                "addon_id": 3204667316,
-                "asset_id": 1395456521,
-                "asset_name": "LocaleSwitcher-0.2.0.zip",
-                "created": "2017-08-28T09:51:59Z",
-                "download_url": "https://github.com/biblibre/omeka-plugin-LocaleSwitcher/releases/download/v0.2.0/LocaleSwitcher-0.2.0.zip",
-                "downloads": 34,
-                "id": 2412607520,
-                "omeka_version_constraint": "2.0",
-                "tag_name": "v0.2.0",
-                "version": "0.2.0"
-            },
-            "0.2.1": {
-                "addon_id": 3204667316,
-                "asset_id": 2303817006,
-                "asset_name": "LocaleSwitcher-0.2.1.zip",
-                "created": "2017-08-28T09:52:09Z",
-                "download_url": "https://github.com/biblibre/omeka-plugin-LocaleSwitcher/releases/download/v0.2.1/LocaleSwitcher-0.2.1.zip",
-                "downloads": 1809,
-                "id": 4174006454,
-                "omeka_version_constraint": "",
-                "tag_name": "v0.2.1",
-                "version": "0.2.1"
-            }
-        }
-    },
     "LoggedInLinks": {
         "dirname": "LoggedInLinks",
         "id": 3805911120,
@@ -15310,30 +15322,6 @@
     },
     "METS Export": {
         "dirname": "MetsExport",
-        "id": 1190007641,
-        "latest_version": "2.3",
-        "owner": "Daniel-KM",
-        "registered": "2020-08-15T15:42:29.524Z",
-        "releases_checked": "2020-08-15T15:42:29.524Z",
-        "repo": "MetsExport",
-        "type": "classic_plugin",
-        "versions": {
-            "2.3": {
-                "addon_id": 1190007641,
-                "asset_id": 3137017754,
-                "asset_name": "2.3.zip",
-                "created": "",
-                "download_url": "https://github.com/Daniel-KM/MetsExport/archive/refs/tags/2.3.zip",
-                "downloads": 0,
-                "id": 795194797,
-                "omeka_version_constraint": "",
-                "tag_name": "2.3",
-                "version": "2.3"
-            }
-        }
-    },
-    "METS Export_UCSCLibrary": {
-        "dirname": "MetsExport",
         "id": 1709342498,
         "latest_version": "1.3",
         "owner": "UCSCLibrary",
@@ -15365,6 +15353,30 @@
                 "omeka_version_constraint": "",
                 "tag_name": "1.3",
                 "version": "1.3"
+            }
+        }
+    },
+    "METS Export_Daniel-KM": {
+        "dirname": "MetsExport",
+        "id": 1190007641,
+        "latest_version": "2.3",
+        "owner": "Daniel-KM",
+        "registered": "2020-08-15T15:42:29.524Z",
+        "releases_checked": "2020-08-15T15:42:29.524Z",
+        "repo": "MetsExport",
+        "type": "classic_plugin",
+        "versions": {
+            "2.3": {
+                "addon_id": 1190007641,
+                "asset_id": 3137017754,
+                "asset_name": "2.3.zip",
+                "created": "",
+                "download_url": "https://github.com/Daniel-KM/MetsExport/archive/refs/tags/2.3.zip",
+                "downloads": 0,
+                "id": 795194797,
+                "omeka_version_constraint": "",
+                "tag_name": "2.3",
+                "version": "2.3"
             }
         }
     },
@@ -16510,30 +16522,6 @@
     },
     "Multiple Collections": {
         "dirname": "MultiCollections",
-        "id": 3561767265,
-        "latest_version": "2.1",
-        "owner": "Daniel-KM",
-        "registered": "2020-08-19T06:22:42.070Z",
-        "releases_checked": "2020-08-19T06:22:42.070Z",
-        "repo": "Omeka-plugin-MultiCollections",
-        "type": "classic_plugin",
-        "versions": {
-            "2.1": {
-                "addon_id": 3561767265,
-                "asset_id": 134742672,
-                "asset_name": "Omeka-plugin-MultiCollections-HEAD.zip",
-                "created": "",
-                "download_url": "https://gitlab.com/Daniel-KM/Omeka-plugin-MultiCollections/-/archive/HEAD/Omeka-plugin-MultiCollections-HEAD.zip",
-                "downloads": 0,
-                "id": 2389146400,
-                "omeka_version_constraint": "",
-                "tag_name": "2.1",
-                "version": "2.1"
-            }
-        }
-    },
-    "Multiple Collections_omeka": {
-        "dirname": "MultiCollections",
         "id": 1219017142,
         "latest_version": "1.0",
         "owner": "omeka",
@@ -16553,6 +16541,30 @@
                 "omeka_version_constraint": "",
                 "tag_name": "1.0",
                 "version": "1.0"
+            }
+        }
+    },
+    "Multiple Collections_Daniel-KM": {
+        "dirname": "MultiCollections",
+        "id": 3561767265,
+        "latest_version": "2.1",
+        "owner": "Daniel-KM",
+        "registered": "2020-08-19T06:22:42.070Z",
+        "releases_checked": "2020-08-19T06:22:42.070Z",
+        "repo": "Omeka-plugin-MultiCollections",
+        "type": "classic_plugin",
+        "versions": {
+            "2.1": {
+                "addon_id": 3561767265,
+                "asset_id": 134742672,
+                "asset_name": "Omeka-plugin-MultiCollections-HEAD.zip",
+                "created": "",
+                "download_url": "https://gitlab.com/Daniel-KM/Omeka-plugin-MultiCollections/-/archive/HEAD/Omeka-plugin-MultiCollections-HEAD.zip",
+                "downloads": 0,
+                "id": 2389146400,
+                "omeka_version_constraint": "",
+                "tag_name": "2.1",
+                "version": "2.1"
             }
         }
     },
@@ -17158,6 +17170,54 @@
     },
     "Neatline Time": {
         "dirname": "NeatlineTime",
+        "id": 941457131,
+        "latest_version": "2.1.2",
+        "owner": "scholarslab",
+        "registered": "2011-06-10T22:23:57Z",
+        "releases_checked": "2020-07-29T20:07:25Z",
+        "repo": "NeatlineTime",
+        "type": "classic_plugin",
+        "versions": {
+            "2.0.4": {
+                "addon_id": 941457131,
+                "asset_id": 4036763580,
+                "asset_name": "2.0.4.zip",
+                "created": "2014-12-16T20:41:20Z",
+                "download_url": "https://github.com/scholarslab/NeatlineTime/archive/refs/tags/2.0.4.zip",
+                "downloads": 0,
+                "id": 344387977,
+                "omeka_version_constraint": "2.0",
+                "tag_name": "2.0.4",
+                "version": "2.0.4"
+            },
+            "2.1.1": {
+                "addon_id": 941457131,
+                "asset_id": 1834262939,
+                "asset_name": "NeatlineTime.zip",
+                "created": "2019-04-08T18:12:29Z",
+                "download_url": "https://github.com/scholarslab/NeatlineTime/releases/download/v2.1.1/NeatlineTime.zip",
+                "downloads": 888,
+                "id": 1697541937,
+                "omeka_version_constraint": "2.0",
+                "tag_name": "v2.1.1",
+                "version": "2.1.1"
+            },
+            "2.1.2": {
+                "addon_id": 941457131,
+                "asset_id": 3316951092,
+                "asset_name": "NeatlineTime-2.1.2.zip",
+                "created": "2020-07-29T20:06:52Z",
+                "download_url": "https://github.com/scholarslab/NeatlineTime/releases/download/2.1.2/NeatlineTime-2.1.2.zip",
+                "downloads": 2205,
+                "id": 4230430347,
+                "omeka_version_constraint": "",
+                "tag_name": "2.1.2",
+                "version": "2.1.2"
+            }
+        }
+    },
+    "Neatline Time_Daniel-KM": {
+        "dirname": "NeatlineTime",
         "id": 564964227,
         "latest_version": "2.3.1",
         "owner": "Daniel-KM",
@@ -17357,54 +17417,6 @@
                 "omeka_version_constraint": "",
                 "tag_name": "2.3.1",
                 "version": "2.3.1"
-            }
-        }
-    },
-    "Neatline Time_scholarslab": {
-        "dirname": "NeatlineTime",
-        "id": 941457131,
-        "latest_version": "2.1.2",
-        "owner": "scholarslab",
-        "registered": "2011-06-10T22:23:57Z",
-        "releases_checked": "2020-07-29T20:07:25Z",
-        "repo": "NeatlineTime",
-        "type": "classic_plugin",
-        "versions": {
-            "2.0.4": {
-                "addon_id": 941457131,
-                "asset_id": 4036763580,
-                "asset_name": "2.0.4.zip",
-                "created": "2014-12-16T20:41:20Z",
-                "download_url": "https://github.com/scholarslab/NeatlineTime/archive/refs/tags/2.0.4.zip",
-                "downloads": 0,
-                "id": 344387977,
-                "omeka_version_constraint": "2.0",
-                "tag_name": "2.0.4",
-                "version": "2.0.4"
-            },
-            "2.1.1": {
-                "addon_id": 941457131,
-                "asset_id": 1834262939,
-                "asset_name": "NeatlineTime.zip",
-                "created": "2019-04-08T18:12:29Z",
-                "download_url": "https://github.com/scholarslab/NeatlineTime/releases/download/v2.1.1/NeatlineTime.zip",
-                "downloads": 888,
-                "id": 1697541937,
-                "omeka_version_constraint": "2.0",
-                "tag_name": "v2.1.1",
-                "version": "2.1.1"
-            },
-            "2.1.2": {
-                "addon_id": 941457131,
-                "asset_id": 3316951092,
-                "asset_name": "NeatlineTime-2.1.2.zip",
-                "created": "2020-07-29T20:06:52Z",
-                "download_url": "https://github.com/scholarslab/NeatlineTime/releases/download/2.1.2/NeatlineTime-2.1.2.zip",
-                "downloads": 2205,
-                "id": 4230430347,
-                "omeka_version_constraint": "",
-                "tag_name": "2.1.2",
-                "version": "2.1.2"
             }
         }
     },
@@ -19233,30 +19245,6 @@
         }
     },
     "OpenLayersZoom": {
-        "dirname": "OpenLayersZoom",
-        "id": 935640329,
-        "latest_version": "2.3",
-        "owner": "Daniel-KM",
-        "registered": "2020-08-24T05:41:47.076Z",
-        "releases_checked": "2020-08-24T05:41:47.076Z",
-        "repo": "OpenLayers-Omeka-Zoom-Plugin",
-        "type": "classic_plugin",
-        "versions": {
-            "2.3": {
-                "addon_id": 935640329,
-                "asset_id": 3723037656,
-                "asset_name": "OpenLayers-Omeka-Zoom-Plugin-HEAD.zip",
-                "created": "",
-                "download_url": "https://gitlab.com/Daniel-KM/OpenLayers-Omeka-Zoom-Plugin/-/archive/HEAD/OpenLayers-Omeka-Zoom-Plugin-HEAD.zip",
-                "downloads": 0,
-                "id": 3895859021,
-                "omeka_version_constraint": "",
-                "tag_name": "2.3",
-                "version": "2.3"
-            }
-        }
-    },
-    "OpenLayersZoom_thisismattmiller": {
         "dirname": "OpenLayersZoom",
         "id": 4008176738,
         "latest_version": "2.3",
