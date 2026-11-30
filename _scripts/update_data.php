@@ -2677,8 +2677,7 @@ class UpdateDataExtensions
                         $namespace = $this->extractNamespaceFromProjectName($projectName);
                         foreach ($allReleases as $release) {
                             // The function array_column() supports objects.
-                            // $counts[$release->name] = array_sum(array_column($release->assets, 'download_count'));
-                            $counts[$release->name] = array_sum(array_column(
+                            $counts[] = array_sum(array_column(
                                 self::filterReleaseZips($namespace, (string) $release->tag_name, $release->assets ?? []),
                                 'download_count'
                             ));
