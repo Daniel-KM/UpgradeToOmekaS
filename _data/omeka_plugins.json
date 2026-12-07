@@ -1121,7 +1121,7 @@
         "latest_version": "1.0.0",
         "owner": "omeka",
         "registered": "2026-11-16T22:26:08Z",
-        "releases_checked": "2026-11-16T22:27:50Z",
+        "releases_checked": "2026-12-11T20:41:55Z",
         "repo": "plugin-Archivematica",
         "type": "classic_plugin",
         "versions": {
@@ -1637,7 +1637,7 @@
         "latest_version": "3.1.0",
         "owner": "gsoules",
         "registered": "2017-09-26T20:34:55Z",
-        "releases_checked": "2025-11-19T18:33:46Z",
+        "releases_checked": "2026-12-07T19:17:21Z",
         "repo": "AvantCustom",
         "type": "classic_plugin",
         "versions": {
@@ -1733,7 +1733,7 @@
         "latest_version": "3.1.0",
         "owner": "gsoules",
         "registered": "2017-09-26T20:36:58Z",
-        "releases_checked": "2024-03-08T22:11:42Z",
+        "releases_checked": "2026-12-04T20:09:08Z",
         "repo": "AvantElements",
         "type": "classic_plugin",
         "versions": {
@@ -6697,10 +6697,10 @@
     "Curatescape SEO": {
         "dirname": "CuratescapeSeo",
         "id": 2852428937,
-        "latest_version": "1.0.1",
+        "latest_version": "1.1",
         "owner": "CPHDH",
         "registered": "2025-11-26T19:16:36Z",
-        "releases_checked": "2026-03-23T15:32:57Z",
+        "releases_checked": "2026-12-09T18:17:26Z",
         "repo": "CuratescapeSeo",
         "type": "classic_plugin",
         "versions": {
@@ -6722,21 +6722,33 @@
                 "asset_name": "CuratescapeSeo-1.0.1.zip",
                 "created": "2026-03-23T15:32:52Z",
                 "download_url": "https://github.com/CPHDH/CuratescapeSeo/releases/download/1.0.1/CuratescapeSeo-1.0.1.zip",
-                "downloads": 51,
+                "downloads": 66,
                 "id": 4154120344,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "3.2",
                 "tag_name": "1.0.1",
                 "version": "1.0.1"
+            },
+            "1.1": {
+                "addon_id": 2852428937,
+                "asset_id": 2151920357,
+                "asset_name": "CuratescapeSeo-1.1.zip",
+                "created": "2026-12-09T18:17:25Z",
+                "download_url": "https://github.com/CPHDH/CuratescapeSeo/releases/download/1.1/CuratescapeSeo-1.1.zip",
+                "downloads": 5,
+                "id": 4287602186,
+                "omeka_version_constraint": "",
+                "tag_name": "1.1",
+                "version": "1.1"
             }
         }
     },
     "Curatescape Stories & Tours": {
         "dirname": "Curatescape",
         "id": 3638797789,
-        "latest_version": "1.0.14",
+        "latest_version": "1.0.15",
         "owner": "CPHDH",
         "registered": "2012-02-29T22:18:49Z",
-        "releases_checked": "2026-09-28T21:18:53Z",
+        "releases_checked": "2026-12-04T20:37:04Z",
         "repo": "Curatescape",
         "type": "classic_plugin",
         "versions": {
@@ -6914,11 +6926,23 @@
                 "asset_name": "Curatescape-1.0.14.zip",
                 "created": "2026-09-24T20:30:02Z",
                 "download_url": "https://github.com/CPHDH/Curatescape/releases/download/1.0.14/Curatescape-1.0.14.zip",
-                "downloads": 17,
+                "downloads": 50,
                 "id": 2362059085,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "3.1.2",
                 "tag_name": "1.0.14",
                 "version": "1.0.14"
+            },
+            "1.0.15": {
+                "addon_id": 3638797789,
+                "asset_id": 1611342619,
+                "asset_name": "Curatescape-1.0.15.zip",
+                "created": "2026-12-04T20:37:03Z",
+                "download_url": "https://github.com/CPHDH/Curatescape/releases/download/1.0.15/Curatescape-1.0.15.zip",
+                "downloads": 7,
+                "id": 4224522715,
+                "omeka_version_constraint": "",
+                "tag_name": "1.0.15",
+                "version": "1.0.15"
             }
         }
     },
@@ -9244,7 +9268,7 @@
         "latest_version": "3.11.1",
         "owner": "omeka",
         "registered": "2011-07-06T13:17:55Z",
-        "releases_checked": "2026-11-09T21:18:37Z",
+        "releases_checked": "2026-12-04T20:34:28Z",
         "repo": "plugin-ExhibitBuilder",
         "type": "classic_plugin",
         "versions": {
@@ -9506,7 +9530,7 @@
                 "asset_name": "ExhibitBuilder-3.11.1.zip",
                 "created": "2026-11-09T21:18:31Z",
                 "download_url": "https://github.com/omeka/plugin-ExhibitBuilder/releases/download/v3.11.1/ExhibitBuilder-3.11.1.zip",
-                "downloads": 20,
+                "downloads": 130,
                 "id": 485030162,
                 "omeka_version_constraint": "",
                 "tag_name": "v3.11.1",
@@ -10972,7 +10996,7 @@
         "latest_version": "4.0",
         "owner": "omeka",
         "registered": "2011-07-06T13:31:13Z",
-        "releases_checked": "2026-11-06T19:00:09Z",
+        "releases_checked": "2026-12-11T19:23:55Z",
         "repo": "plugin-Geolocation",
         "type": "classic_plugin",
         "versions": {
@@ -11799,7 +11823,7 @@
         "latest_version": "1.2",
         "owner": "omeka",
         "registered": "2012-02-07T18:33:42Z",
-        "releases_checked": "2026-02-02T17:21:17Z",
+        "releases_checked": "2026-12-12T02:12:22Z",
         "repo": "plugin-GuestUser",
         "type": "classic_plugin",
         "versions": {
@@ -11833,7 +11857,7 @@
                 "asset_name": "GuestUser-1.2.zip",
                 "created": "2021-09-21T21:13:29Z",
                 "download_url": "https://github.com/omeka/plugin-GuestUser/releases/download/v1.2/GuestUser-1.2.zip",
-                "downloads": 1478,
+                "downloads": 1518,
                 "id": 494209711,
                 "omeka_version_constraint": "",
                 "tag_name": "v1.2",
@@ -17867,10 +17891,10 @@
     "OAI-PMH Harvester": {
         "dirname": "OaipmhHarvester",
         "id": 1240679931,
-        "latest_version": "2.0.4",
+        "latest_version": "2.0.5",
         "owner": "omeka",
         "registered": "2011-04-26T16:13:48Z",
-        "releases_checked": "2025-09-25T18:44:27Z",
+        "releases_checked": "2026-12-05T04:16:37Z",
         "repo": "plugin-OaipmhHarvester",
         "type": "classic_plugin",
         "versions": {
@@ -17904,11 +17928,23 @@
                 "asset_name": "OaipmhHarvester-2.0.4.zip",
                 "created": "2023-10-03T22:03:33Z",
                 "download_url": "https://github.com/omeka/plugin-OaipmhHarvester/releases/download/v2.0.4/OaipmhHarvester-2.0.4.zip",
-                "downloads": 636,
+                "downloads": 675,
                 "id": 1656399815,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "2.0",
                 "tag_name": "v2.0.4",
                 "version": "2.0.4"
+            },
+            "2.0.5": {
+                "addon_id": 1240679931,
+                "asset_id": 223658375,
+                "asset_name": "OaipmhHarvester-2.0.5.zip",
+                "created": "2026-12-05T04:15:24Z",
+                "download_url": "https://github.com/omeka/plugin-OaipmhHarvester/releases/download/v2.0.5/OaipmhHarvester-2.0.5.zip",
+                "downloads": 6,
+                "id": 364746577,
+                "omeka_version_constraint": "",
+                "tag_name": "v2.0.5",
+                "version": "2.0.5"
             }
         }
     },
@@ -19550,7 +19586,7 @@
         "latest_version": "1.2",
         "owner": "zerocrates",
         "registered": "2014-10-02T00:07:44Z",
-        "releases_checked": "2024-05-23T19:38:39Z",
+        "releases_checked": "2026-12-12T05:21:55Z",
         "repo": "PdfEmbed",
         "type": "classic_plugin",
         "versions": {
@@ -19584,7 +19620,7 @@
                 "asset_name": "PdfEmbed-1.2.zip",
                 "created": "2024-05-23T19:38:33Z",
                 "download_url": "https://github.com/zerocrates/PdfEmbed/releases/download/v1.2/PdfEmbed-1.2.zip",
-                "downloads": 970,
+                "downloads": 1040,
                 "id": 2464721104,
                 "omeka_version_constraint": "",
                 "tag_name": "v1.2",
@@ -23398,10 +23434,10 @@
     "Static Site Export": {
         "dirname": "StaticSiteExport",
         "id": 123312881,
-        "latest_version": "1.0",
+        "latest_version": "1.0.1",
         "owner": "omeka",
         "registered": "2025-04-22T02:15:52Z",
-        "releases_checked": "2026-04-20T18:54:05Z",
+        "releases_checked": "2026-12-01T17:08:50Z",
         "repo": "plugin-StaticSiteExport",
         "type": "classic_plugin",
         "versions": {
@@ -23411,11 +23447,23 @@
                 "asset_name": "StaticSiteExport-1.0.zip",
                 "created": "2026-04-20T18:53:52Z",
                 "download_url": "https://github.com/omeka/plugin-StaticSiteExport/releases/download/v1.0/StaticSiteExport-1.0.zip",
-                "downloads": 65,
+                "downloads": 86,
                 "id": 656218308,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "3.0",
                 "tag_name": "v1.0",
                 "version": "1.0"
+            },
+            "1.0.1": {
+                "addon_id": 123312881,
+                "asset_id": 2266231112,
+                "asset_name": "StaticSiteExport-1.0.1.zip",
+                "created": "2026-12-01T17:08:49Z",
+                "download_url": "https://github.com/omeka/plugin-StaticSiteExport/releases/download/v1.0.1/StaticSiteExport-1.0.1.zip",
+                "downloads": 5,
+                "id": 2818225896,
+                "omeka_version_constraint": "",
+                "tag_name": "v1.0.1",
+                "version": "1.0.1"
             }
         }
     },
@@ -26650,10 +26698,10 @@
     "Zotero Import": {
         "dirname": "ZoteroImport",
         "id": 4059432186,
-        "latest_version": "2.3",
+        "latest_version": "2.4",
         "owner": "omeka",
         "registered": "2011-07-06T14:37:44Z",
-        "releases_checked": "2025-09-11T19:48:14Z",
+        "releases_checked": "2026-12-03T21:22:20Z",
         "repo": "plugin-ZoteroImport",
         "type": "classic_plugin",
         "versions": {
@@ -26687,11 +26735,23 @@
                 "asset_name": "ZoteroImport-2.3.zip",
                 "created": "2024-05-29T13:09:23Z",
                 "download_url": "https://github.com/omeka/plugin-ZoteroImport/releases/download/v2.3/ZoteroImport-2.3.zip",
-                "downloads": 503,
+                "downloads": 515,
                 "id": 1892991359,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "2.0",
                 "tag_name": "v2.3",
                 "version": "2.3"
+            },
+            "2.4": {
+                "addon_id": 4059432186,
+                "asset_id": 2041885311,
+                "asset_name": "ZoteroImport-2.4.zip",
+                "created": "2026-12-03T21:22:04Z",
+                "download_url": "https://github.com/omeka/plugin-ZoteroImport/releases/download/v2.4/ZoteroImport-2.4.zip",
+                "downloads": 5,
+                "id": 4004533468,
+                "omeka_version_constraint": "",
+                "tag_name": "v2.4",
+                "version": "2.4"
             }
         }
     },
