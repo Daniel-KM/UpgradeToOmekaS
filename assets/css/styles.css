@@ -106,6 +106,16 @@
     .addon-status { display: block; font-size: 0.85em; color: #888; }
     .addon-fork { opacity: 0.8; }
     .addon-fork-source { display: block; font-size: 0.85em; color: #888; }
+    .addon-title { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5em; }
+    .addon-external { color: #888; line-height: 1; }
+    .addon-external:hover { color: #337ab7; }
+    .addon-dialog-author { color: #666; }
+    .addon-dialog-fields { display: grid; grid-template-columns: max-content 1fr; gap: 0.2em 1em; }
+    .addon-dialog-fields dt { font-weight: normal; color: #888; }
+    .addon-dialog-fields dd { margin: 0; overflow-wrap: anywhere; }
+    .addon-dialog-readme { border-top: 1px solid #dee2e6; margin-top: 1em; padding-top: 1em; }
+    .addon-dialog-readme-body img { max-width: 100%; }
+    .addon-dialog-readme-body pre { background-color: #f6f8fa; padding: 0.5em; overflow-x: auto; }
     .addon-inactive { opacity: 0.6; }
     .addon-target span { display: block; }
     .addon-omeka-org, .addon-upgradable { font-size: 0.85em; color: #888; }

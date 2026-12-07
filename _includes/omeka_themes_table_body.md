@@ -10,6 +10,7 @@
     {%- assign t_prs = 'Demandes de fusion ouvertes/total' -%}
     {%- assign t_fork = 'Dérivé' -%}
     {%- assign t_fork_of = 'dérivé de' -%}
+    {%- assign t_open_repository = 'Ouvrir le dépôt dans un nouvel onglet' -%}
     {%- assign t_own_commits = 'commits propres' -%}
     {%- assign t_archived = 'Archivé' -%}
     {%- assign t_gone = 'Disparu' -%}
@@ -24,6 +25,7 @@
     {%- assign t_prs = 'Pull requests open/total' -%}
     {%- assign t_fork = 'Fork' -%}
     {%- assign t_fork_of = 'fork of' -%}
+    {%- assign t_open_repository = 'Open the repository in a new tab' -%}
     {%- assign t_own_commits = 'own commits' -%}
     {%- assign t_archived = 'Archived' -%}
     {%- assign t_gone = 'Gone' -%}
@@ -33,7 +35,10 @@
     <tr{% if addon['Status'] and addon['Status'] != '' %} class="addon-inactive"{% elsif addon['Fork source'] and addon['Fork source'] != '' %} class="addon-fork"{% endif %}>
         <td>
         {% unless addon['Name'] == nil %}
-            <a href="{{ addon['Url'] }}" class="link addon-link">{{ addon['Name'] }}</a>
+            <span class="addon-title">
+                <a href="{{ addon['Url'] }}" class="link addon-link addon-details">{{ addon['Name'] }}</a>
+                <a href="{{ addon['Url'] }}" class="addon-external" target="_blank" rel="noopener" title="{{ t_open_repository }}" aria-label="{{ t_open_repository }}"><svg viewBox="0 0 16 16" width="1em" height="1em" aria-hidden="true"><path fill="currentColor" d="M9 2h5v5h-1.5V4.6L7.3 9.8 6.2 8.7l5.2-5.2H9V2zM3 4h4v1.5H3.5v7h7V9H12v4.5a.5.5 0 0 1-.5.5h-9a.5.5 0 0 1-.5-.5v-9A.5.5 0 0 1 3 4z"/></svg></a>
+            </span>
             <span class="addon-repo" hidden>{{ addon['Url'] | split: '/' | last }} {{ addon['Directory name'] }}</span>
             {%- if addon['Fork source'] and addon['Fork source'] != '' -%}
                 {%- assign fork_account = addon['Url'] | remove: 'https://github.com/' | remove: 'https://gitlab.com/' | split: '/' | first -%}

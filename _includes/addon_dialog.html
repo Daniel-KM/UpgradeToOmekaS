@@ -1,0 +1,340 @@
+{%- if page.lang == 'fr' -%}
+    {%- capture labels -%}{
+        "close": "Fermer",
+        "loading": "Chargement…",
+        "unavailable": "Informations non disponibles.",
+        "readme": "Lisez-moi",
+        "readmeUnavailable": "Le fichier lisez-moi n’est pas disponible.",
+        "readOnRepository": "Lire sur le dépôt",
+        "version": "Version",
+        "omekaOrg": "Version sur omeka.org",
+        "upgradable": "Migrable vers Omeka S",
+        "constraint": "Compatibilité",
+        "updated": "Mis à jour",
+        "created": "Créé",
+        "license": "Licence",
+        "tags": "Mots-clés",
+        "dependencies": "Dépendances",
+        "directory": "Dossier",
+        "status": "Statut",
+        "forkOf": "Dérivé de",
+        "ownCommits": "commits propres",
+        "repository": "Dépôt",
+        "mirrors": "Miroirs",
+        "forks": "Autres dépôts",
+        "support": "Support",
+        "website": "Site",
+        "download": "Télécharger",
+        "stats": "Stats",
+        "downloads": "téléchargements",
+        "versions": "versions",
+        "gitTags": "tags",
+        "stars": "étoiles",
+        "watchers": "abonnés",
+        "forksCount": "dérivés",
+        "issues": "tickets ouverts",
+        "prs": "fusions ouvertes"
+    }{%- endcapture -%}
+{%- else -%}
+    {%- capture labels -%}{
+        "close": "Close",
+        "loading": "Loading…",
+        "unavailable": "Information not available.",
+        "readme": "Readme",
+        "readmeUnavailable": "The readme is not available.",
+        "readOnRepository": "Read on the repository",
+        "version": "Version",
+        "omekaOrg": "Version on omeka.org",
+        "upgradable": "Upgradable to Omeka S",
+        "constraint": "Compatibility",
+        "updated": "Updated",
+        "created": "Created",
+        "license": "License",
+        "tags": "Tags",
+        "dependencies": "Dependencies",
+        "directory": "Directory",
+        "status": "Status",
+        "forkOf": "Fork of",
+        "ownCommits": "own commits",
+        "repository": "Repository",
+        "mirrors": "Mirrors",
+        "forks": "Other repositories",
+        "support": "Support",
+        "website": "Website",
+        "download": "Download",
+        "stats": "Stats",
+        "downloads": "downloads",
+        "versions": "releases",
+        "gitTags": "tags",
+        "stars": "stars",
+        "watchers": "watchers",
+        "forksCount": "forks",
+        "issues": "open issues",
+        "prs": "open pull requests"
+    }{%- endcapture -%}
+{%- endif -%}
+<div class="modal fade addon-dialog" id="addon-dialog" tabindex="-1" aria-labelledby="addon-dialog-title" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="addon-dialog-title"></h5>
+                <a class="addon-external ms-2" target="_blank" rel="noopener"></a>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+            <div class="modal-body">
+                <div class="addon-dialog-info"></div>
+                <div class="addon-dialog-readme"></div>
+            </div>
+        </div>
+    </div>
+</div>
+<script type="text/javascript">
+(function () {
+    var container = document.getElementById('entry-list');
+    var element = document.getElementById('addon-dialog');
+    if (!container || !element || typeof bootstrap === 'undefined') {
+        return;
+    }
+
+    var labels = {{ labels }};
+    var lang = {{ page.lang | default: site.default_lang | jsonify }};
+    var dataUrl = {{ '/assets/data/' | append: include.data | append: '.json' | relative_url | jsonify }};
+    // Outside of the content of the page, whose styles may shift the dialog.
+    document.body.appendChild(element);
+    var modal = new bootstrap.Modal(element);
+    var title = element.querySelector('.modal-title');
+    var external = element.querySelector('.modal-header .addon-external');
+    var info = element.querySelector('.addon-dialog-info');
+    var readme = element.querySelector('.addon-dialog-readme');
+    element.querySelector('.btn-close').setAttribute('aria-label', labels.close);
+    external.innerHTML = container.querySelector('.addon-external') ? container.querySelector('.addon-external').innerHTML : '↗';
+
+    var dataPromise = null;
+    var loadData = function () {
+        dataPromise = dataPromise || fetch(dataUrl)
+            .then(function (response) { return response.json(); })
+            .then(function (rows) {
+                var byUrl = {};
+                rows.forEach(function (row) {
+                    if (row.Url) {
+                        byUrl[row.Url.replace(/\/+$/, '')] = row;
+                    }
+                });
+                return byUrl;
+            });
+        return dataPromise;
+    };
+
+    var el = function (tag, attrs, text) {
+        var node = document.createElement(tag);
+        Object.keys(attrs || {}).forEach(function (key) { node.setAttribute(key, attrs[key]); });
+        if (text !== undefined && text !== null) {
+            node.textContent = text;
+        }
+        return node;
+    };
+    var link = function (url, text) {
+        return el('a', { href: url, target: '_blank', rel: 'noopener' }, text || url);
+    };
+    var owner = function (url) {
+        return (new URL(url).pathname.split('/')[1] || '').toLowerCase();
+    };
+    var list = function (urls) {
+        var span = el('span');
+        urls.forEach(function (url, index) {
+            if (index) {
+                span.appendChild(document.createTextNode(', '));
+            }
+            span.appendChild(link(url, url.replace(/^https?:\/\//, '')));
+        });
+        return span;
+    };
+
+    var renderInfo = function (addon) {
+        info.textContent = '';
+        if (addon.Author) {
+            var author = addon['Author link'] ? link(addon['Author link'], addon.Author) : el('span', {}, addon.Author);
+            info.appendChild(el('p', { 'class': 'addon-dialog-author' })).appendChild(author);
+        }
+        if (addon.Description) {
+            info.appendChild(el('p', { 'class': 'addon-dialog-description' }, addon.Description));
+        }
+
+        var dl = el('dl', { 'class': 'addon-dialog-fields' });
+        var add = function (label, value) {
+            if (value === undefined || value === null || value === '') {
+                return;
+            }
+            dl.appendChild(el('dt', {}, label));
+            var dd = dl.appendChild(el('dd'));
+            typeof value === 'string' ? dd.textContent = value : dd.appendChild(value);
+        };
+        var url = addon.Url.replace(/\/+$/, '');
+        var alternates = (addon['Alternate urls'] || '').split(',').map(function (u) { return u.trim(); }).filter(Boolean);
+        var mirrors = alternates.filter(function (u) { return owner(u) === owner(url); });
+        var others = alternates.filter(function (u) { return owner(u) !== owner(url); });
+        var stats = [
+            ['Total downloads', labels.downloads], ['Count versions', labels.versions], ['Count tags', labels.gitTags],
+            ['Stars', labels.stars], ['Watchers', labels.watchers], ['Forks', labels.forksCount],
+            ['Open issues', labels.issues], ['Open PRs', labels.prs]
+        ].filter(function (stat) { return addon[stat[0]] && addon[stat[0]] !== '0'; })
+            .map(function (stat) { return addon[stat[0]] + ' ' + stat[1]; })
+            .join(' · ');
+
+        add(labels.version, addon['Last version']);
+        add(labels.omekaOrg, addon['Omeka.org']);
+        add(labels.upgradable, addon.Upgradable);
+        add(labels.constraint, addon['Omeka constraint'] || addon['Omeka target']);
+        add(labels.updated, (addon['Last update'] || '').slice(0, 10));
+        add(labels.created, (addon['Creation date'] || '').slice(0, 10));
+        add(labels.license, addon.License);
+        add(labels.tags, addon.Tags);
+        add(labels.dependencies, addon.Dependencies);
+        add(labels.directory, addon['Directory name']);
+        add(labels.status, addon.Status);
+        if (addon['Fork source']) {
+            var fork = el('span');
+            fork.appendChild(link(addon['Fork source'], addon['Fork source'].replace(/^https?:\/\//, '')));
+            if (addon['Fork commits']) {
+                fork.appendChild(document.createTextNode(', +' + addon['Fork commits'] + ' ' + labels.ownCommits));
+            }
+            add(labels.forkOf, fork);
+        }
+        add(labels.repository, list([url]));
+        add(labels.mirrors, mirrors.length ? list(mirrors) : '');
+        add(labels.forks, others.length ? list(others) : '');
+        add(labels.support, addon['Support link'] ? link(addon['Support link']) : '');
+        add(labels.website, addon.Link && addon.Link.replace(/\/+$/, '') !== url ? link(addon.Link) : '');
+        add(labels.download, addon['Last released zip'] ? link(addon['Last released zip'], addon['Last released zip'].split('/').pop()) : '');
+        add(labels.stats, stats);
+        info.appendChild(dl);
+    };
+
+    // Libraries to render the readme, loaded only when needed.
+    var librariesPromise = null;
+    var loadLibraries = function () {
+        var load = function (src, integrity) {
+            return new Promise(function (resolve, reject) {
+                var script = el('script', { src: src, integrity: integrity, crossorigin: 'anonymous', referrerpolicy: 'no-referrer' });
+                script.onload = resolve;
+                script.onerror = reject;
+                document.head.appendChild(script);
+            });
+        };
+        librariesPromise = librariesPromise || Promise.all([
+            load('https://cdnjs.cloudflare.com/ajax/libs/marked/12.0.2/marked.min.js', 'sha512-xeUh+KxNyTufZOje++oQHstlMQ8/rpyzPuM+gjMFYK3z5ILJGE7l2NvYL+XfliKURMpBIKKp1XoPN/qswlSMFA=='),
+            load('https://cdnjs.cloudflare.com/ajax/libs/dompurify/3.1.6/purify.min.js', 'sha512-jB0TkTBeQC9ZSkBqDhdmfTv1qdfbWpGE72yJ/01Srq6hEzZIz2xkz1e57p9ai7IeHMwEG7HpzG6NdptChif5Pg==')
+        ]);
+        return librariesPromise;
+    };
+
+    var fetchText = function (url) {
+        return fetch(url).then(function (response) {
+            if (!response.ok) {
+                throw new Error(response.status);
+            }
+            return response.text();
+        });
+    };
+    var firstOf = function (urls) {
+        return urls.reduce(function (promise, item) {
+            return promise.catch(function () {
+                return fetchText(item.url).then(function (text) { return { text: text, item: item }; });
+            });
+        }, Promise.reject(new Error('none')));
+    };
+
+    // The french readme is preferred on french pages.
+    var names = (lang === 'fr' ? ['LISEZMOI.md'] : []).concat(['README.md', 'readme.md', 'Readme.md']);
+
+    var fetchReadme = function (url) {
+        var parsed = new URL(url);
+        var path = parsed.pathname.replace(/^\/+|\/+$/g, '');
+        if (parsed.hostname === 'github.com') {
+            var parts = path.split('/');
+            var repo = parts.slice(0, 2).join('/');
+            var branch = parts[2] === 'tree' && parts[3] ? parts[3] : 'HEAD';
+            var dir = parts[2] === 'tree' ? parts.slice(4).join('/') : '';
+            dir = dir ? dir + '/' : '';
+            return firstOf(names.map(function (name) {
+                return {
+                    url: 'https://raw.githubusercontent.com/' + repo + '/' + branch + '/' + dir + name,
+                    blob: 'https://github.com/' + repo + '/blob/' + branch + '/' + dir,
+                    raw: 'https://raw.githubusercontent.com/' + repo + '/' + branch + '/' + dir
+                };
+            }));
+        }
+        if (parsed.hostname === 'gitlab.com') {
+            var api = 'https://gitlab.com/api/v4/projects/' + encodeURIComponent(path);
+            return fetch(api).then(function (response) { return response.json(); }).then(function (project) {
+                var branch = project.default_branch || 'HEAD';
+                return firstOf(names.map(function (name) {
+                    return {
+                        url: api + '/repository/files/' + encodeURIComponent(name) + '/raw?ref=' + encodeURIComponent(branch),
+                        blob: 'https://gitlab.com/' + path + '/-/blob/' + branch + '/',
+                        raw: 'https://gitlab.com/' + path + '/-/raw/' + branch + '/'
+                    };
+                }));
+            });
+        }
+        return Promise.reject(new Error('host'));
+    };
+
+    var renderReadme = function (url) {
+        readme.textContent = '';
+        readme.appendChild(el('h5', {}, labels.readme));
+        var body = readme.appendChild(el('div', { 'class': 'addon-dialog-readme-body' }, labels.loading));
+        Promise.all([fetchReadme(url), loadLibraries()]).then(function (results) {
+            var result = results[0];
+            body.innerHTML = DOMPurify.sanitize(marked.parse(result.text));
+            // Relative links and images target the repository.
+            body.querySelectorAll('a[href]').forEach(function (a) {
+                var href = a.getAttribute('href');
+                if (!/^([a-z]+:|#|\/\/)/i.test(href)) {
+                    a.setAttribute('href', result.item.blob + href.replace(/^\.?\//, ''));
+                }
+                if (!/^#/.test(a.getAttribute('href'))) {
+                    a.setAttribute('target', '_blank');
+                    a.setAttribute('rel', 'noopener');
+                }
+            });
+            body.querySelectorAll('img[src]').forEach(function (img) {
+                var src = img.getAttribute('src');
+                if (!/^([a-z]+:|\/\/)/i.test(src)) {
+                    img.setAttribute('src', result.item.raw + src.replace(/^\.?\//, ''));
+                }
+                img.setAttribute('loading', 'lazy');
+            });
+        }).catch(function () {
+            body.textContent = labels.readmeUnavailable + ' ';
+            body.appendChild(link(url, labels.readOnRepository));
+        });
+    };
+
+    var open = function (url, name) {
+        title.textContent = name;
+        external.setAttribute('href', url);
+        external.setAttribute('title', url);
+        info.textContent = labels.loading;
+        readme.textContent = '';
+        modal.show();
+        loadData().then(function (byUrl) {
+            var addon = byUrl[url.replace(/\/+$/, '')];
+            addon ? renderInfo(addon) : info.textContent = labels.unavailable;
+        }).catch(function () {
+            info.textContent = labels.unavailable;
+        });
+        renderReadme(url);
+    };
+
+    container.addEventListener('click', function (event) {
+        var target = event.target.closest('.addon-details');
+        // Keep the default behavior to open the link in a new tab or window.
+        if (!target || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) {
+            return;
+        }
+        event.preventDefault();
+        open(target.getAttribute('href'), target.textContent.trim());
+    });
+})();
+</script>

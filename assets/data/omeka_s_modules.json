@@ -1,0 +1,4 @@
+---
+layout: null
+---
+{{ site.data.omeka_s_modules | jsonify }}
