@@ -146,10 +146,10 @@
     "Access": {
         "dirname": "Access",
         "id": 978920321,
-        "latest_version": "3.4.51",
+        "latest_version": "3.4.52",
         "owner": "Daniel-KM",
         "registered": "2020-01-20T18:58:41Z",
-        "releases_checked": "2026-11-13T19:07:03Z",
+        "releases_checked": "2026-12-16T08:32:04Z",
         "repo": "Omeka-S-module-Access",
         "type": "s_module",
         "versions": {
@@ -752,6 +752,18 @@
                 "omeka_version_constraint": "^4.1.0",
                 "tag_name": "3.4.51",
                 "version": "3.4.51"
+            },
+            "3.4.52": {
+                "addon_id": 978920321,
+                "asset_id": 4087755815,
+                "asset_name": "Access-3.4.52.zip",
+                "created": "2026-12-14T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-Access/releases/download/3.4.52/Access-3.4.52.zip",
+                "downloads": 1,
+                "id": 1705688062,
+                "omeka_version_constraint": "^4.1.0",
+                "tag_name": "3.4.52",
+                "version": "3.4.52"
             }
         }
     },
@@ -1058,10 +1070,10 @@
     "Adminer database manager": {
         "dirname": "Adminer",
         "id": 978560404,
-        "latest_version": "3.4.18-p6.3.1",
+        "latest_version": "3.4.18-p6.3.2",
         "owner": "Daniel-KM",
         "registered": "2021-02-04T07:16:16.850Z",
-        "releases_checked": "2026-11-23T09:18:24.938Z",
+        "releases_checked": "2026-12-14T15:12:46.335Z",
         "repo": "Omeka-S-module-Adminer",
         "type": "s_module",
         "versions": {
@@ -1352,6 +1364,18 @@
                 "omeka_version_constraint": "^3.1.0 || ^4.0.0",
                 "tag_name": "3.4.18-p6.3.1",
                 "version": "3.4.18-p6.3.1"
+            },
+            "3.4.18-p6.3.2": {
+                "addon_id": 978560404,
+                "asset_id": 960786685,
+                "asset_name": "Adminer-3.4.18-p6.3.2.zip",
+                "created": "2026-12-14T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-Adminer/releases/download/3.4.18-p6.3.2/Adminer-3.4.18-p6.3.2.zip",
+                "downloads": 12,
+                "id": 2746328311,
+                "omeka_version_constraint": "^3.1.0 || ^4.0.0",
+                "tag_name": "3.4.18-p6.3.2",
+                "version": "3.4.18-p6.3.2"
             }
         }
     },
@@ -1382,10 +1406,10 @@
     "Advanced Resource Template": {
         "dirname": "AdvancedResourceTemplate",
         "id": 2694999351,
-        "latest_version": "3.4.57",
+        "latest_version": "3.4.58",
         "owner": "Daniel-KM",
         "registered": "2020-09-02T11:02:09.954Z",
-        "releases_checked": "2026-11-03T12:14:46.608Z",
+        "releases_checked": "2026-12-16T13:57:16.891Z",
         "repo": "Omeka-S-module-AdvancedResourceTemplate",
         "type": "s_module",
         "versions": {
@@ -2000,16 +2024,28 @@
                 "omeka_version_constraint": "^4.0.0",
                 "tag_name": "3.4.57",
                 "version": "3.4.57"
+            },
+            "3.4.58": {
+                "addon_id": 2694999351,
+                "asset_id": 364794454,
+                "asset_name": "AdvancedResourceTemplate-3.4.58.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-AdvancedResourceTemplate/releases/download/3.4.58/AdvancedResourceTemplate-3.4.58.zip",
+                "downloads": 1,
+                "id": 1782041192,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "3.4.58",
+                "version": "3.4.58"
             }
         }
     },
     "Advanced Search": {
         "dirname": "AdvancedSearch",
         "id": 130296694,
-        "latest_version": "3.4.70",
+        "latest_version": "3.4.71",
         "owner": "Daniel-KM",
         "registered": "2021-08-24T11:28:20.667Z",
-        "releases_checked": "2026-12-10T07:20:00.226Z",
+        "releases_checked": "2026-12-14T15:12:44.382Z",
         "repo": "Omeka-S-module-AdvancedSearch",
         "type": "s_module",
         "versions": {
@@ -3056,6 +3092,18 @@
                 "omeka_version_constraint": "^4.1.0",
                 "tag_name": "3.4.70",
                 "version": "3.4.70"
+            },
+            "3.4.71": {
+                "addon_id": 130296694,
+                "asset_id": 3238473524,
+                "asset_name": "AdvancedSearch-3.4.71.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-AdvancedSearch/releases/download/3.4.71/AdvancedSearch-3.4.71.zip",
+                "downloads": 20,
+                "id": 1456596687,
+                "omeka_version_constraint": "^4.1.0",
+                "tag_name": "3.4.71",
+                "version": "3.4.71"
             }
         }
     },
@@ -3206,7 +3254,7 @@
     "Advanced Search adapter for Solr": {
         "dirname": "SearchSolr",
         "id": 2110164110,
-        "latest_version": "3.5.78",
+        "latest_version": "3.5.79",
         "owner": "Daniel-KM",
         "registered": "2020-04-27T20:04:51Z",
         "releases_checked": "2026-11-16T14:05:01Z",
@@ -4076,6 +4124,18 @@
                 "omeka_version_constraint": "^4.1.0",
                 "tag_name": "3.5.78",
                 "version": "3.5.78"
+            },
+            "3.5.79": {
+                "addon_id": 2110164110,
+                "asset_id": 1367452115,
+                "asset_name": "SearchSolr-3.5.79.zip",
+                "created": "",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-SearchSolr/releases/download/3.5.79/SearchSolr-3.5.79.zip",
+                "downloads": 0,
+                "id": 3403072580,
+                "omeka_version_constraint": "^4.1.0",
+                "tag_name": "3.5.79",
+                "version": "3.5.79"
             }
         }
     },
@@ -4265,7 +4325,7 @@
                 "download_url": "https://gitlab.com/6piTech/allineamento/omeka-s-module-find-idref/-/archive/v0.2.0/allineamento-v0.2.0.zip",
                 "downloads": 0,
                 "id": 3340853520,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "^4.0.0",
                 "tag_name": "v0.2.0",
                 "version": "0.2.0"
             },
@@ -4277,7 +4337,7 @@
                 "download_url": "https://gitlab.com/6piTech/allineamento/omeka-s-module-find-idref/-/archive/v0.4.0/allineamento-v0.4.0.zip",
                 "downloads": 0,
                 "id": 3282836898,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "^4.0.0",
                 "tag_name": "v0.4.0",
                 "version": "0.4.0"
             },
@@ -4301,7 +4361,7 @@
                 "download_url": "https://gitlab.com/6piTech/allineamento/omeka-s-module-find-idref/-/archive/v0.9.0/allineamento-v0.9.0.zip",
                 "downloads": 0,
                 "id": 3413413617,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "^4.0.0",
                 "tag_name": "v0.9.0",
                 "version": "0.9.0"
             },
@@ -4313,7 +4373,7 @@
                 "download_url": "https://gitlab.com/6piTech/allineamento/omeka-s-module-find-idref/-/archive/v0.10.0/allineamento-v0.10.0.zip",
                 "downloads": 0,
                 "id": 971501679,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "^4.0.0",
                 "tag_name": "v0.10.0",
                 "version": "0.10.0"
             },
@@ -4325,7 +4385,7 @@
                 "download_url": "https://gitlab.com/6piTech/allineamento/omeka-s-module-find-idref/-/archive/v0.10.1/allineamento-v0.10.1.zip",
                 "downloads": 0,
                 "id": 1323352313,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "^4.0.0",
                 "tag_name": "v0.10.1",
                 "version": "0.10.1"
             },
@@ -4337,7 +4397,7 @@
                 "download_url": "https://gitlab.com/6piTech/allineamento/omeka-s-module-find-idref/-/archive/v1.0.0-RC1/allineamento-v1.0.0-RC1.zip",
                 "downloads": 0,
                 "id": 2262433743,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "^4.0.0",
                 "tag_name": "v1.0.0-RC1",
                 "version": "1.0.0-RC1"
             },
@@ -4349,7 +4409,7 @@
                 "download_url": "https://gitlab.com/6piTech/allineamento/omeka-s-module-find-idref/-/archive/v1.0.0-RC2/allineamento-v1.0.0-RC2.zip",
                 "downloads": 0,
                 "id": 533769845,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "^4.0.0",
                 "tag_name": "v1.0.0-RC2",
                 "version": "1.0.0-RC2"
             },
@@ -4361,7 +4421,7 @@
                 "download_url": "https://gitlab.com/6piTech/allineamento/omeka-s-module-find-idref/-/archive/v1.0.0-RC3/allineamento-v1.0.0-RC3.zip",
                 "downloads": 0,
                 "id": 1758961379,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "^4.0.0",
                 "tag_name": "v1.0.0-RC3",
                 "version": "1.0.0-RC3"
             },
@@ -4373,7 +4433,7 @@
                 "download_url": "https://gitlab.com/6piTech/allineamento/omeka-s-module-find-idref/-/archive/1.0.0-RC4/allineamento-1.0.0-RC4.zip",
                 "downloads": 0,
                 "id": 4138928960,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "^4.0.0",
                 "tag_name": "1.0.0-RC4",
                 "version": "1.0.0-RC4"
             },
@@ -4385,7 +4445,7 @@
                 "download_url": "https://gitlab.com/6piTech/allineamento/omeka-s-module-find-idref/-/archive/v1.0.0-RC5/allineamento-v1.0.0-RC5.zip",
                 "downloads": 0,
                 "id": 2176072662,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "^4.0.0",
                 "tag_name": "v1.0.0-RC5",
                 "version": "1.0.0-RC5"
             },
@@ -4802,10 +4862,10 @@
     "Analytics": {
         "dirname": "Analytics",
         "id": 3346543595,
-        "latest_version": "3.4.17",
+        "latest_version": "3.4.18",
         "owner": "Daniel-KM",
         "registered": "2026-02-17T13:30:41.188Z",
-        "releases_checked": "2026-11-24T17:27:07.532Z",
+        "releases_checked": "2026-12-16T08:58:07.982Z",
         "repo": "Omeka-S-module-Analytics",
         "type": "s_module",
         "versions": {
@@ -4880,16 +4940,28 @@
                 "omeka_version_constraint": "^4.0.0",
                 "tag_name": "3.4.17",
                 "version": "3.4.17"
+            },
+            "3.4.18": {
+                "addon_id": 3346543595,
+                "asset_id": 1175969432,
+                "asset_name": "Analytics-3.4.18.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-Analytics/releases/download/3.4.18/Analytics-3.4.18.zip",
+                "downloads": 41,
+                "id": 1730069152,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "3.4.18",
+                "version": "3.4.18"
             }
         }
     },
     "Analytics Snippet": {
         "dirname": "AnalyticsSnippet",
         "id": 2389795350,
-        "latest_version": "3.4.8",
+        "latest_version": "3.4.9",
         "owner": "Daniel-KM",
         "registered": "2017-11-13T14:19:42Z",
-        "releases_checked": "2026-11-13T19:07:00Z",
+        "releases_checked": "2026-12-16T08:58:12Z",
         "repo": "Omeka-S-module-AnalyticsSnippet",
         "type": "s_module",
         "versions": {
@@ -5036,6 +5108,18 @@
                 "omeka_version_constraint": "^4.0.0",
                 "tag_name": "3.4.8",
                 "version": "3.4.8"
+            },
+            "3.4.9": {
+                "addon_id": 2389795350,
+                "asset_id": 3524688069,
+                "asset_name": "AnalyticsSnippet-3.4.9.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-AnalyticsSnippet/releases/download/3.4.9/AnalyticsSnippet-3.4.9.zip",
+                "downloads": 62,
+                "id": 1038655875,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "3.4.9",
+                "version": "3.4.9"
             }
         }
     },
@@ -6302,10 +6386,10 @@
     "Archive Repertory": {
         "dirname": "ArchiveRepertory",
         "id": 1795014982,
-        "latest_version": "3.15.18",
+        "latest_version": "3.15.19",
         "owner": "Daniel-KM",
         "registered": "2017-03-28T11:16:01Z",
-        "releases_checked": "2026-09-07T07:22:46Z",
+        "releases_checked": "2026-12-16T12:57:48Z",
         "repo": "Omeka-S-module-ArchiveRepertory",
         "type": "s_module",
         "versions": {
@@ -6464,6 +6548,18 @@
                 "omeka_version_constraint": "^3.0.0 || ^4.0.0",
                 "tag_name": "3.15.18",
                 "version": "3.15.18"
+            },
+            "3.15.19": {
+                "addon_id": 1795014982,
+                "asset_id": 4180003596,
+                "asset_name": "ArchiveRepertory-3.15.19.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-ArchiveRepertory/releases/download/3.15.19/ArchiveRepertory-3.15.19.zip",
+                "downloads": 1,
+                "id": 3501203176,
+                "omeka_version_constraint": "^3.1.0 || ^4.0.0",
+                "tag_name": "3.15.19",
+                "version": "3.15.19"
             }
         }
     },
@@ -7982,10 +8078,10 @@
     "Block Plus": {
         "dirname": "BlockPlus",
         "id": 2649758456,
-        "latest_version": "3.4.48",
+        "latest_version": "3.4.49",
         "owner": "Daniel-KM",
         "registered": "2019-07-23T09:09:26Z",
-        "releases_checked": "2026-12-01T07:35:53Z",
+        "releases_checked": "2026-12-16T08:32:02Z",
         "repo": "Omeka-S-module-BlockPlus",
         "type": "s_module",
         "versions": {
@@ -8852,6 +8948,18 @@
                 "omeka_version_constraint": "^4.1.0",
                 "tag_name": "3.4.48",
                 "version": "3.4.48"
+            },
+            "3.4.49": {
+                "addon_id": 2649758456,
+                "asset_id": 3526172351,
+                "asset_name": "BlockPlus-3.4.49.zip",
+                "created": "2026-12-16T08:30:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-BlockPlus/releases/download/3.4.49/BlockPlus-3.4.49.zip",
+                "downloads": 1,
+                "id": 2577679737,
+                "omeka_version_constraint": "^4.1.0",
+                "tag_name": "3.4.49",
+                "version": "3.4.49"
             }
         }
     },
@@ -9173,7 +9281,7 @@
         "latest_version": "3.4.10",
         "owner": "Daniel-KM",
         "registered": "2026-02-16T12:19:39.268Z",
-        "releases_checked": "2026-12-07T13:54:45.084Z",
+        "releases_checked": "2026-12-14T13:47:40.876Z",
         "repo": "Omeka-S-module-BotChallenge",
         "type": "s_module",
         "versions": {
@@ -12494,10 +12602,10 @@
     "COinS_Daniel-KM": {
         "dirname": "Coins",
         "id": 544051743,
-        "latest_version": "3.4.6",
+        "latest_version": "3.4.7",
         "owner": "Daniel-KM",
         "registered": "2020-08-23T06:55:22.510Z",
-        "releases_checked": "2026-04-21T07:29:01.811Z",
+        "releases_checked": "2026-12-14T15:12:48.436Z",
         "repo": "Omeka-S-module-Coins",
         "type": "s_module",
         "versions": {
@@ -12560,6 +12668,18 @@
                 "omeka_version_constraint": "^3.0.0 || ^4.0.0",
                 "tag_name": "3.4.6",
                 "version": "3.4.6"
+            },
+            "3.4.7": {
+                "addon_id": 544051743,
+                "asset_id": 4134552517,
+                "asset_name": "Coins-3.4.6.zip",
+                "created": "",
+                "download_url": "https://gitlab.com/api/v4/projects/Daniel-KM%2FOmeka-S-module-Coins/packages/generic/Coins/3.4.6/Coins-3.4.6.zip",
+                "downloads": 0,
+                "id": 258216234,
+                "omeka_version_constraint": "^3.0.0 || ^4.0.0",
+                "tag_name": "3.4.7",
+                "version": "3.4.7"
             }
         }
     },
@@ -12626,10 +12746,10 @@
     "CSSEditor": {
         "dirname": "CSSEditor",
         "id": 2989538159,
-        "latest_version": "1.3.1",
+        "latest_version": "1.3.2",
         "owner": "omeka-s-modules",
         "registered": "2019-06-27T14:18:32Z",
-        "releases_checked": "2025-10-21T14:05:30Z",
+        "releases_checked": "2026-12-16T00:19:34Z",
         "repo": "CSSEditor",
         "type": "s_module",
         "versions": {
@@ -12704,6 +12824,18 @@
                 "omeka_version_constraint": "^3.0.0 || ^4.0.0",
                 "tag_name": "v1.3.1",
                 "version": "1.3.1"
+            },
+            "1.3.2": {
+                "addon_id": 2989538159,
+                "asset_id": 2128602143,
+                "asset_name": "CSSEditor-1.3.2.zip",
+                "created": "2026-12-16T00:19:28Z",
+                "download_url": "https://github.com/omeka-s-modules/CSSEditor/releases/download/v1.3.2/CSSEditor-1.3.2.zip",
+                "downloads": 9,
+                "id": 4072562694,
+                "omeka_version_constraint": "^3.0.0 || ^4.0.0",
+                "tag_name": "v1.3.2",
+                "version": "1.3.2"
             }
         }
     },
@@ -12713,7 +12845,7 @@
         "latest_version": "2.7.0",
         "owner": "omeka-s-modules",
         "registered": "2015-07-30T23:24:12Z",
-        "releases_checked": "2026-12-09T02:03:54Z",
+        "releases_checked": "2026-12-14T20:28:55Z",
         "repo": "CSVImport",
         "type": "s_module",
         "versions": {
@@ -13769,7 +13901,7 @@
         "latest_version": "0.0.0",
         "owner": "ateeducacion",
         "registered": "2026-09-18T11:19:13Z",
-        "releases_checked": "2026-12-10T22:41:34Z",
+        "releases_checked": "2026-12-13T11:16:15Z",
         "repo": "omeka-s-CodeSnippets",
         "type": "s_module",
         "versions": {
@@ -16082,10 +16214,10 @@
     "Contribute": {
         "dirname": "Contribute",
         "id": 3764537888,
-        "latest_version": "3.4.42",
+        "latest_version": "3.4.43",
         "owner": "Daniel-KM",
         "registered": "2020-06-02T14:08:38Z",
-        "releases_checked": "2026-12-01T07:35:53Z",
+        "releases_checked": "2026-12-15T09:38:00Z",
         "repo": "Omeka-S-module-Contribute",
         "type": "s_module",
         "versions": {
@@ -16520,6 +16652,18 @@
                 "omeka_version_constraint": "^4.0.0",
                 "tag_name": "3.4.42",
                 "version": "3.4.42"
+            },
+            "3.4.43": {
+                "addon_id": 3764537888,
+                "asset_id": 491719199,
+                "asset_name": "Contribute-3.4.43.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-Contribute/releases/download/3.4.43/Contribute-3.4.43.zip",
+                "downloads": 4,
+                "id": 2913191673,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "3.4.43",
+                "version": "3.4.43"
             }
         }
     },
@@ -17834,10 +17978,10 @@
     "DRE SEO": {
         "dirname": "DRESEO",
         "id": 900683719,
-        "latest_version": "1.5.0",
+        "latest_version": "1.6.0",
         "owner": "AM-Digital-Research-Environment",
         "registered": "2026-06-03T18:03:34Z",
-        "releases_checked": "2026-12-11T19:21:48Z",
+        "releases_checked": "2026-12-14T12:59:59Z",
         "repo": "DRE-SEO",
         "type": "s_module",
         "versions": {
@@ -18128,16 +18272,28 @@
                 "omeka_version_constraint": "^4.2.1",
                 "tag_name": "v1.5.0",
                 "version": "1.5.0"
+            },
+            "1.6.0": {
+                "addon_id": 900683719,
+                "asset_id": 4244074208,
+                "asset_name": "DRESeo.zip",
+                "created": "2026-12-14T12:59:56Z",
+                "download_url": "https://github.com/AM-Digital-Research-Environment/DRE-SEO/releases/download/v1.6.0/DRESeo.zip",
+                "downloads": 14,
+                "id": 3093833246,
+                "omeka_version_constraint": "^4.2.1",
+                "tag_name": "v1.6.0",
+                "version": "1.6.0"
             }
         }
     },
     "DRE Search": {
         "dirname": "DRESearch",
         "id": 3122915725,
-        "latest_version": "1.47.0",
+        "latest_version": "1.48.0",
         "owner": "AM-Digital-Research-Environment",
         "registered": "2026-06-02T05:24:34Z",
-        "releases_checked": "2026-12-11T19:01:44Z",
+        "releases_checked": "2026-12-15T13:13:56Z",
         "repo": "DRESearch",
         "type": "s_module",
         "versions": {
@@ -18752,6 +18908,18 @@
                 "omeka_version_constraint": "^4.2.1",
                 "tag_name": "v1.47.0",
                 "version": "1.47.0"
+            },
+            "1.48.0": {
+                "addon_id": 3122915725,
+                "asset_id": 1389029039,
+                "asset_name": "DRESearch.zip",
+                "created": "2026-12-15T13:13:54Z",
+                "download_url": "https://github.com/AM-Digital-Research-Environment/DRESearch/releases/download/v1.48.0/DRESearch.zip",
+                "downloads": 2,
+                "id": 554044935,
+                "omeka_version_constraint": "^4.2.1",
+                "tag_name": "v1.48.0",
+                "version": "1.48.0"
             }
         }
     },
@@ -18761,7 +18929,7 @@
         "latest_version": "2.65.0",
         "owner": "AM-Digital-Research-Environment",
         "registered": "2026-03-27T10:33:14Z",
-        "releases_checked": "2026-12-11T19:50:05Z",
+        "releases_checked": "2026-12-16T12:39:53Z",
         "repo": "DRE-Visualizations",
         "type": "s_module",
         "versions": {
@@ -20337,6 +20505,66 @@
                 "tag_name": "semantic-inputs-87",
                 "version": "semantic-inputs-87"
             },
+            "semantic-inputs-88": {
+                "addon_id": 3845826928,
+                "asset_id": 712636321,
+                "asset_name": "semantic-inputs-88.zip",
+                "created": "2026-12-11T18:48:06Z",
+                "download_url": "https://github.com/AM-Digital-Research-Environment/DRE-Visualizations/archive/refs/tags/semantic-inputs-88.zip",
+                "downloads": 8,
+                "id": 3824518913,
+                "omeka_version_constraint": "^4.2.1",
+                "tag_name": "semantic-inputs-88",
+                "version": "semantic-inputs-88"
+            },
+            "semantic-inputs-89": {
+                "addon_id": 3845826928,
+                "asset_id": 387571217,
+                "asset_name": "semantic-inputs-89.zip",
+                "created": "2026-12-11T18:48:06Z",
+                "download_url": "https://github.com/AM-Digital-Research-Environment/DRE-Visualizations/archive/refs/tags/semantic-inputs-89.zip",
+                "downloads": 8,
+                "id": 2498934679,
+                "omeka_version_constraint": "^4.2.1",
+                "tag_name": "semantic-inputs-89",
+                "version": "semantic-inputs-89"
+            },
+            "semantic-inputs-90": {
+                "addon_id": 3845826928,
+                "asset_id": 3512037317,
+                "asset_name": "semantic-inputs-90.zip",
+                "created": "2026-12-14T06:34:44Z",
+                "download_url": "https://github.com/AM-Digital-Research-Environment/DRE-Visualizations/archive/refs/tags/semantic-inputs-90.zip",
+                "downloads": 8,
+                "id": 4097130098,
+                "omeka_version_constraint": "^4.2.1",
+                "tag_name": "semantic-inputs-90",
+                "version": "semantic-inputs-90"
+            },
+            "semantic-inputs-91": {
+                "addon_id": 3845826928,
+                "asset_id": 3962914421,
+                "asset_name": "semantic-inputs-91.zip",
+                "created": "2026-12-14T06:34:44Z",
+                "download_url": "https://github.com/AM-Digital-Research-Environment/DRE-Visualizations/archive/refs/tags/semantic-inputs-91.zip",
+                "downloads": 8,
+                "id": 2201095908,
+                "omeka_version_constraint": "^4.2.1",
+                "tag_name": "semantic-inputs-91",
+                "version": "semantic-inputs-91"
+            },
+            "semantic-inputs-92": {
+                "addon_id": 3845826928,
+                "asset_id": 2878684325,
+                "asset_name": "semantic-inputs-92.zip",
+                "created": "2026-12-14T06:34:44Z",
+                "download_url": "https://github.com/AM-Digital-Research-Environment/DRE-Visualizations/archive/refs/tags/semantic-inputs-92.zip",
+                "downloads": 7,
+                "id": 440098654,
+                "omeka_version_constraint": "^4.2.1",
+                "tag_name": "semantic-inputs-92",
+                "version": "semantic-inputs-92"
+            },
             "1.12.0": {
                 "addon_id": 3845826928,
                 "asset_id": 2942303687,
@@ -21362,10 +21590,10 @@
     "Data Type Extended Date Time": {
         "dirname": "DataTypeEdtf",
         "id": 1984227645,
-        "latest_version": "3.4.9",
+        "latest_version": "3.4.10",
         "owner": "Daniel-KM",
         "registered": "2026-04-06T15:07:06.665Z",
-        "releases_checked": "2026-11-16T07:17:45.380Z",
+        "releases_checked": "2026-12-14T15:12:43.506Z",
         "repo": "Omeka-S-module-DataTypeEdtf",
         "type": "s_module",
         "versions": {
@@ -21440,6 +21668,18 @@
                 "omeka_version_constraint": "^3.2 || ^4.0",
                 "tag_name": "3.4.9",
                 "version": "3.4.9"
+            },
+            "3.4.10": {
+                "addon_id": 1984227645,
+                "asset_id": 1145198899,
+                "asset_name": "DataTypeEdtf-3.4.10.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-DataTypeEdtf/releases/download/3.4.10/DataTypeEdtf-3.4.10.zip",
+                "downloads": 1,
+                "id": 3577643358,
+                "omeka_version_constraint": "^3.2 || ^4.0",
+                "tag_name": "3.4.10",
+                "version": "3.4.10"
             }
         }
     },
@@ -22550,10 +22790,10 @@
     "Derivative Media Optimizer": {
         "dirname": "DerivativeMedia",
         "id": 610548149,
-        "latest_version": "3.4.18",
+        "latest_version": "3.4.19",
         "owner": "Daniel-KM",
         "registered": "2020-09-28T09:16:22.690Z",
-        "releases_checked": "2026-11-13T19:07:00.827Z",
+        "releases_checked": "2026-12-14T15:12:52.661Z",
         "repo": "Omeka-S-module-DerivativeMedia",
         "type": "s_module",
         "versions": {
@@ -22760,6 +23000,18 @@
                 "omeka_version_constraint": "^4.1.0",
                 "tag_name": "3.4.18",
                 "version": "3.4.18"
+            },
+            "3.4.19": {
+                "addon_id": 610548149,
+                "asset_id": 1576648601,
+                "asset_name": "DerivativeMedia-3.4.19.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-DerivativeMedia/releases/download/3.4.19/DerivativeMedia-3.4.19.zip",
+                "downloads": 5,
+                "id": 1645430224,
+                "omeka_version_constraint": "^4.1.0",
+                "tag_name": "3.4.19",
+                "version": "3.4.19"
             }
         }
     },
@@ -22793,7 +23045,7 @@
         "latest_version": "1.1.0",
         "owner": "eddiebardad",
         "registered": "2026-12-06T05:03:12Z",
-        "releases_checked": "",
+        "releases_checked": "2026-12-15T00:59:57Z",
         "repo": "dexgrid",
         "type": "s_module",
         "versions": {
@@ -22817,7 +23069,7 @@
         "latest_version": "1.1.0",
         "owner": "eddiebardad",
         "registered": "2026-12-06T05:03:30Z",
-        "releases_checked": "",
+        "releases_checked": "2026-12-12T23:27:11Z",
         "repo": "dexingest",
         "type": "s_module",
         "versions": {
@@ -22925,7 +23177,7 @@
         "latest_version": "0.0.0",
         "owner": "ateeducacion",
         "registered": "2025-04-10T17:06:56Z",
-        "releases_checked": "2026-12-11T02:12:40Z",
+        "releases_checked": "2026-12-13T10:52:09Z",
         "repo": "omeka-s-DiskQuota",
         "type": "s_module",
         "versions": {
@@ -23006,10 +23258,10 @@
     "Diva IIIF Viewer": {
         "dirname": "Diva",
         "id": 2543471053,
-        "latest_version": "3.4.4-7.2.2",
+        "latest_version": "3.4.5-p7.6.1",
         "owner": "Daniel-KM",
         "registered": "2019-01-16T09:15:41Z",
-        "releases_checked": "2026-04-27T10:37:00Z",
+        "releases_checked": "2026-12-15T16:32:19Z",
         "repo": "Omeka-s-module-Diva",
         "type": "s_module",
         "versions": {
@@ -23108,6 +23360,18 @@
                 "omeka_version_constraint": "^3.1 || ^4.0",
                 "tag_name": "3.4.4-7.2.2",
                 "version": "3.4.4-7.2.2"
+            },
+            "3.4.5-p7.6.1": {
+                "addon_id": 2543471053,
+                "asset_id": 1133074820,
+                "asset_name": "Diva-3.4.5-p7.6.1.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-s-module-Diva/releases/download/3.4.5-p7.6.1/Diva-3.4.5-p7.6.1.zip",
+                "downloads": 1,
+                "id": 3107387632,
+                "omeka_version_constraint": "^3.1 || ^4.0",
+                "tag_name": "3.4.5-p7.6.1",
+                "version": "3.4.5-p7.6.1"
             }
         }
     },
@@ -23198,7 +23462,7 @@
     "Dspace Connector": {
         "dirname": "DspaceConnector",
         "id": 2641102859,
-        "latest_version": "1.7.1",
+        "latest_version": "1.1.0",
         "owner": "omeka-s-modules",
         "registered": "2015-03-02T23:56:03Z",
         "releases_checked": "2026-06-05T21:44:09Z",
@@ -23930,10 +24194,10 @@
     "Easy Admin": {
         "dirname": "EasyAdmin",
         "id": 3576889194,
-        "latest_version": "3.4.53",
+        "latest_version": "3.4.55",
         "owner": "Daniel-KM",
         "registered": "2022-02-04T09:58:40.470Z",
-        "releases_checked": "2026-11-24T13:01:55.854Z",
+        "releases_checked": "2026-12-16T13:06:36.468Z",
         "repo": "Omeka-S-module-EasyAdmin",
         "type": "s_module",
         "versions": {
@@ -24608,6 +24872,30 @@
                 "omeka_version_constraint": "^4.0.0",
                 "tag_name": "3.4.53",
                 "version": "3.4.53"
+            },
+            "3.4.54": {
+                "addon_id": 3576889194,
+                "asset_id": 2914094512,
+                "asset_name": "EasyAdmin-3.4.54.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-EasyAdmin/releases/download/3.4.54/EasyAdmin-3.4.54.zip",
+                "downloads": 13,
+                "id": 769695117,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "3.4.54",
+                "version": "3.4.54"
+            },
+            "3.4.55": {
+                "addon_id": 3576889194,
+                "asset_id": 2281291968,
+                "asset_name": "EasyAdmin-3.4.55.zip",
+                "created": "2026-12-14T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-EasyAdmin/releases/download/3.4.55/EasyAdmin-3.4.55.zip",
+                "downloads": 42,
+                "id": 1525132571,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "3.4.55",
+                "version": "3.4.55"
             }
         }
     },
@@ -24941,7 +25229,7 @@
         "latest_version": "0.0.0",
         "owner": "erseco",
         "registered": "2026-01-12T06:30:27Z",
-        "releases_checked": "2026-12-11T02:37:10Z",
+        "releases_checked": "2026-12-15T18:56:24Z",
         "repo": "omeka-s-exelearning",
         "type": "s_module",
         "versions": {
@@ -25391,6 +25679,30 @@
             }
         }
     },
+    "Express Exhibit Importer": {
+        "dirname": "ExpressExhibitImporter",
+        "id": 2515523201,
+        "latest_version": "0.0.9.6",
+        "owner": "Tyjmz",
+        "registered": "2026-12-13T06:50:45Z",
+        "releases_checked": "2026-12-15T19:45:58Z",
+        "repo": "Express-Exhibit-Importer",
+        "type": "s_module",
+        "versions": {
+            "0.0.9.6": {
+                "addon_id": 2515523201,
+                "asset_id": 1927375313,
+                "asset_name": "HEAD.zip",
+                "created": "",
+                "download_url": "https://github.com/Tyjmz/Express-Exhibit-Importer/archive/HEAD.zip",
+                "downloads": 0,
+                "id": 378509586,
+                "omeka_version_constraint": "^4.1.0",
+                "tag_name": "0.0.9.6",
+                "version": "0.0.9.6"
+            }
+        }
+    },
     "Extended Site Description": {
         "dirname": "ExtendedSiteDescription",
         "id": 263345554,
@@ -25742,13 +26054,85 @@
     "Extract Text_Daniel-KM": {
         "dirname": "ExtractText",
         "id": 1298221742,
-        "latest_version": "2.1.0",
+        "latest_version": "2.2.0-beta",
         "owner": "Daniel-KM",
         "registered": "2026-12-08T18:25:14.231Z",
-        "releases_checked": "",
+        "releases_checked": "2026-12-14T12:56:22.343Z",
         "repo": "Omeka-S-module-ExtractText",
         "type": "s_module",
         "versions": {
+            "1.0.0": {
+                "addon_id": 1298221742,
+                "asset_id": 4206812494,
+                "asset_name": "v1.0.0.zip",
+                "created": "",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-ExtractText/archive/refs/tags/v1.0.0.zip",
+                "downloads": 0,
+                "id": 1575462375,
+                "omeka_version_constraint": "^1.4.0",
+                "tag_name": "v1.0.0",
+                "version": "1.0.0"
+            },
+            "1.1.0": {
+                "addon_id": 1298221742,
+                "asset_id": 1556731642,
+                "asset_name": "v1.1.0.zip",
+                "created": "",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-ExtractText/archive/refs/tags/v1.1.0.zip",
+                "downloads": 0,
+                "id": 1545981904,
+                "omeka_version_constraint": "^1.4.0 || ^2.0.0",
+                "tag_name": "v1.1.0",
+                "version": "1.1.0"
+            },
+            "1.1.1": {
+                "addon_id": 1298221742,
+                "asset_id": 1638530890,
+                "asset_name": "v1.1.1.zip",
+                "created": "",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-ExtractText/archive/refs/tags/v1.1.1.zip",
+                "downloads": 0,
+                "id": 723713862,
+                "omeka_version_constraint": "^1.4.0 || ^2.0.0",
+                "tag_name": "v1.1.1",
+                "version": "1.1.1"
+            },
+            "1.2.0": {
+                "addon_id": 1298221742,
+                "asset_id": 1830931559,
+                "asset_name": "v1.2.0.zip",
+                "created": "",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-ExtractText/archive/refs/tags/v1.2.0.zip",
+                "downloads": 0,
+                "id": 1583575433,
+                "omeka_version_constraint": "^3.0.0",
+                "tag_name": "v1.2.0",
+                "version": "1.2.0"
+            },
+            "1.2.1": {
+                "addon_id": 1298221742,
+                "asset_id": 1346495959,
+                "asset_name": "v1.2.1.zip",
+                "created": "",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-ExtractText/archive/refs/tags/v1.2.1.zip",
+                "downloads": 0,
+                "id": 694436127,
+                "omeka_version_constraint": "^3.0.0",
+                "tag_name": "v1.2.1",
+                "version": "1.2.1"
+            },
+            "2.1.0-alto": {
+                "addon_id": 1298221742,
+                "asset_id": 2173481095,
+                "asset_name": "2.1.0-alto.zip",
+                "created": "",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-ExtractText/archive/refs/tags/2.1.0-alto.zip",
+                "downloads": 0,
+                "id": 3474903784,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "2.1.0-alto",
+                "version": "2.1.0-alto"
+            },
             "2.1.0": {
                 "addon_id": 1298221742,
                 "asset_id": 1509195338,
@@ -25760,6 +26144,18 @@
                 "omeka_version_constraint": "^4.0.0",
                 "tag_name": "2.1.0",
                 "version": "2.1.0"
+            },
+            "2.2.0-beta": {
+                "addon_id": 1298221742,
+                "asset_id": 1379245606,
+                "asset_name": "2.2.0-beta.zip",
+                "created": "",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-ExtractText/archive/refs/tags/2.2.0-beta.zip",
+                "downloads": 0,
+                "id": 3142413421,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "2.2.0-beta",
+                "version": "2.2.0-beta"
             }
         }
     },
@@ -25769,7 +26165,7 @@
         "latest_version": "1.5.0",
         "owner": "fitnycdigitalinitiatives",
         "registered": "2020-04-22T15:45:11Z",
-        "releases_checked": "2026-11-11T16:03:07Z",
+        "releases_checked": "2026-12-14T18:59:23Z",
         "repo": "FITModule",
         "type": "s_module",
         "versions": {
@@ -26102,7 +26498,7 @@
     "Fedora Connector": {
         "dirname": "FedoraConnector",
         "id": 2000609867,
-        "latest_version": "1.7.1",
+        "latest_version": "1.1.0",
         "owner": "omeka-s-modules",
         "registered": "2015-04-03T17:25:30Z",
         "releases_checked": "2026-06-08T21:38:44Z",
@@ -29258,10 +29654,10 @@
     "Guest": {
         "dirname": "Guest",
         "id": 3324184636,
-        "latest_version": "3.4.47",
+        "latest_version": "3.4.48",
         "owner": "Daniel-KM",
         "registered": "2020-08-23T14:04:18.151Z",
-        "releases_checked": "2026-12-07T11:10:25.220Z",
+        "releases_checked": "2026-12-16T12:40:18.355Z",
         "repo": "Omeka-S-module-Guest",
         "type": "s_module",
         "versions": {
@@ -29912,6 +30308,18 @@
                 "omeka_version_constraint": "^4.1.0",
                 "tag_name": "3.4.47",
                 "version": "3.4.47"
+            },
+            "3.4.48": {
+                "addon_id": 3324184636,
+                "asset_id": 4058654566,
+                "asset_name": "Guest-3.4.48.zip",
+                "created": "2026-12-14T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-Guest/releases/download/3.4.48/Guest-3.4.48.zip",
+                "downloads": 1,
+                "id": 3319997008,
+                "omeka_version_constraint": "^4.1.0",
+                "tag_name": "3.4.48",
+                "version": "3.4.48"
             }
         }
     },
@@ -30074,10 +30482,10 @@
     "Guest Private Role": {
         "dirname": "GuestPrivate",
         "id": 1277939154,
-        "latest_version": "3.4.9",
+        "latest_version": "3.4.10",
         "owner": "Daniel-KM",
         "registered": "2023-07-20T10:24:48.811Z",
-        "releases_checked": "2026-12-07T10:04:10.125Z",
+        "releases_checked": "2026-12-14T15:12:45.758Z",
         "repo": "Omeka-S-module-GuestPrivate",
         "type": "s_module",
         "versions": {
@@ -30188,6 +30596,18 @@
                 "omeka_version_constraint": "^4.1.0",
                 "tag_name": "3.4.9",
                 "version": "3.4.9"
+            },
+            "3.4.10": {
+                "addon_id": 1277939154,
+                "asset_id": 3453645124,
+                "asset_name": "GuestPrivate-3.4.10.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-GuestPrivate/releases/download/3.4.10/GuestPrivate-3.4.10.zip",
+                "downloads": 1,
+                "id": 2954599371,
+                "omeka_version_constraint": "^4.1.0",
+                "tag_name": "3.4.10",
+                "version": "3.4.10"
             }
         }
     },
@@ -30689,7 +31109,7 @@
         "latest_version": "1.3.0",
         "owner": "omeka-s-modules",
         "registered": "2023-07-14T18:21:39Z",
-        "releases_checked": "2026-06-08T21:39:36Z",
+        "releases_checked": "2026-12-16T00:33:46Z",
         "repo": "Hierarchy",
         "type": "s_module",
         "versions": {
@@ -31838,10 +32258,10 @@
     "IIIF Search_Daniel-KM": {
         "dirname": "IiifSearch",
         "id": 302399461,
-        "latest_version": "3.4.19",
+        "latest_version": "3.4.20",
         "owner": "Daniel-KM",
         "registered": "2020-08-23T14:04:23.678Z",
-        "releases_checked": "2026-11-30T08:50:10.608Z",
+        "releases_checked": "2026-12-16T09:28:21.526Z",
         "repo": "Omeka-S-module-IiifSearch",
         "type": "s_module",
         "versions": {
@@ -32036,16 +32456,28 @@
                 "omeka_version_constraint": "^3.1 || ^4.0",
                 "tag_name": "3.4.19",
                 "version": "3.4.19"
+            },
+            "3.4.20": {
+                "addon_id": 302399461,
+                "asset_id": 4243780590,
+                "asset_name": "IiifSearch-3.4.20.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-IiifSearch/releases/download/3.4.20/IiifSearch-3.4.20.zip",
+                "downloads": 33,
+                "id": 4140864864,
+                "omeka_version_constraint": "^3.1 || ^4.0",
+                "tag_name": "3.4.20",
+                "version": "3.4.20"
             }
         }
     },
     "IIIF Server": {
         "dirname": "IiifServer",
         "id": 4142043609,
-        "latest_version": "3.6.37",
+        "latest_version": "3.6.38",
         "owner": "Daniel-KM",
         "registered": "2017-03-06T12:04:44Z",
-        "releases_checked": "2026-11-24T08:04:42Z",
+        "releases_checked": "2026-12-15T12:25:18Z",
         "repo": "Omeka-S-module-IiifServer",
         "type": "s_module",
         "versions": {
@@ -32828,6 +33260,18 @@
                 "omeka_version_constraint": "^3.1 || ^4.0",
                 "tag_name": "3.6.37",
                 "version": "3.6.37"
+            },
+            "3.6.38": {
+                "addon_id": 4142043609,
+                "asset_id": 2207664463,
+                "asset_name": "IiifServer-3.6.38.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-IiifServer/releases/download/3.6.38/IiifServer-3.6.38.zip",
+                "downloads": 19,
+                "id": 1286280606,
+                "omeka_version_constraint": "^3.1 || ^4.0",
+                "tag_name": "3.6.38",
+                "version": "3.6.38"
             }
         }
     },
@@ -33074,10 +33518,10 @@
     "IWAC SEO": {
         "dirname": "IWACSEO",
         "id": 3519480207,
-        "latest_version": "1.7.2",
+        "latest_version": "1.9.1",
         "owner": "fmadore",
         "registered": "2026-06-06T11:02:44Z",
-        "releases_checked": "2026-12-06T14:48:12Z",
+        "releases_checked": "2026-12-16T11:40:41Z",
         "repo": "IWAC-SEO",
         "type": "s_module",
         "versions": {
@@ -33404,6 +33848,42 @@
                 "omeka_version_constraint": "^4.2.0",
                 "tag_name": "v1.7.2",
                 "version": "1.7.2"
+            },
+            "1.8.0": {
+                "addon_id": 3519480207,
+                "asset_id": 1080573699,
+                "asset_name": "IwacSeo-1.8.0.zip",
+                "created": "2026-12-14T13:00:02Z",
+                "download_url": "https://github.com/fmadore/IWAC-SEO/releases/download/v1.8.0/IwacSeo-1.8.0.zip",
+                "downloads": 2,
+                "id": 3744459741,
+                "omeka_version_constraint": "^4.2.0",
+                "tag_name": "v1.8.0",
+                "version": "1.8.0"
+            },
+            "1.9.0": {
+                "addon_id": 3519480207,
+                "asset_id": 2043000617,
+                "asset_name": "IwacSeo-1.9.0.zip",
+                "created": "2026-12-16T10:09:33Z",
+                "download_url": "https://github.com/fmadore/IWAC-SEO/releases/download/v1.9.0/IwacSeo-1.9.0.zip",
+                "downloads": 3,
+                "id": 3740107242,
+                "omeka_version_constraint": "^4.2.0",
+                "tag_name": "v1.9.0",
+                "version": "1.9.0"
+            },
+            "1.9.1": {
+                "addon_id": 3519480207,
+                "asset_id": 2470911681,
+                "asset_name": "IwacSeo-1.9.1.zip",
+                "created": "2026-12-16T11:38:03Z",
+                "download_url": "https://github.com/fmadore/IWAC-SEO/releases/download/v1.9.1/IwacSeo-1.9.1.zip",
+                "downloads": 2,
+                "id": 2850730364,
+                "omeka_version_constraint": "^4.2.0",
+                "tag_name": "v1.9.1",
+                "version": "1.9.1"
             }
         }
     },
@@ -33434,10 +33914,10 @@
     "IWAC Visualizations": {
         "dirname": "IwacVisualizations",
         "id": 3342236804,
-        "latest_version": "2.18.0",
+        "latest_version": "2.19.0",
         "owner": "fmadore",
         "registered": "2026-04-09T15:42:34Z",
-        "releases_checked": "2026-12-11T08:45:57Z",
+        "releases_checked": "2026-12-16T11:58:44Z",
         "repo": "IwacVisualizations",
         "type": "s_module",
         "versions": {
@@ -34052,6 +34532,30 @@
                 "omeka_version_constraint": "^4.0.0",
                 "tag_name": "data-build-48744746680-1",
                 "version": "data-build-48744746680-1"
+            },
+            "data-build-49228587455-1": {
+                "addon_id": 3342236804,
+                "asset_id": 1358087399,
+                "asset_name": "iwac-data.zip",
+                "created": "2026-12-14T06:38:09Z",
+                "download_url": "https://github.com/fmadore/IwacVisualizations/releases/download/data-build-49228587455-1/iwac-data.zip",
+                "downloads": 2,
+                "id": 59444589,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "data-build-49228587455-1",
+                "version": "data-build-49228587455-1"
+            },
+            "data-build-49776972856-1": {
+                "addon_id": 3342236804,
+                "asset_id": 985298404,
+                "asset_name": "iwac-data.zip",
+                "created": "2026-12-16T10:37:53Z",
+                "download_url": "https://github.com/fmadore/IwacVisualizations/releases/download/data-build-49776972856-1/iwac-data.zip",
+                "downloads": 2,
+                "id": 1789597364,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "data-build-49776972856-1",
+                "version": "data-build-49776972856-1"
             },
             "data": {
                 "addon_id": 3342236804,
@@ -35432,6 +35936,42 @@
                 "omeka_version_constraint": "^4.0.0",
                 "tag_name": "v2.18.0",
                 "version": "2.18.0"
+            },
+            "2.18.1": {
+                "addon_id": 3342236804,
+                "asset_id": 3784954925,
+                "asset_name": "IwacVisualizations-2.18.1.zip",
+                "created": "2026-12-14T07:01:31Z",
+                "download_url": "https://github.com/fmadore/IwacVisualizations/releases/download/v2.18.1/IwacVisualizations-2.18.1.zip",
+                "downloads": 2,
+                "id": 3277224244,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "v2.18.1",
+                "version": "2.18.1"
+            },
+            "2.18.2": {
+                "addon_id": 3342236804,
+                "asset_id": 3037829006,
+                "asset_name": "IwacVisualizations-2.18.2.zip",
+                "created": "2026-12-14T07:20:18Z",
+                "download_url": "https://github.com/fmadore/IwacVisualizations/releases/download/v2.18.2/IwacVisualizations-2.18.2.zip",
+                "downloads": 3,
+                "id": 1516185742,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "v2.18.2",
+                "version": "2.18.2"
+            },
+            "2.19.0": {
+                "addon_id": 3342236804,
+                "asset_id": 1117490699,
+                "asset_name": "IwacVisualizations-2.19.0.zip",
+                "created": "2026-12-16T10:37:53Z",
+                "download_url": "https://github.com/fmadore/IwacVisualizations/releases/download/v2.19.0/IwacVisualizations-2.19.0.zip",
+                "downloads": 3,
+                "id": 3046318997,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "v2.19.0",
+                "version": "2.19.0"
             }
         }
     },
@@ -35630,10 +36170,10 @@
     "Image Server": {
         "dirname": "ImageServer",
         "id": 4043664812,
-        "latest_version": "3.6.29",
+        "latest_version": "3.6.30",
         "owner": "Daniel-KM",
         "registered": "2020-03-12T11:40:04Z",
-        "releases_checked": "2026-11-24T08:04:42Z",
+        "releases_checked": "2026-12-15T15:15:53Z",
         "repo": "Omeka-S-module-ImageServer",
         "type": "s_module",
         "versions": {
@@ -36044,6 +36584,18 @@
                 "omeka_version_constraint": "^3.1 || ^4.0",
                 "tag_name": "3.6.29",
                 "version": "3.6.29"
+            },
+            "3.6.30": {
+                "addon_id": 4043664812,
+                "asset_id": 357953998,
+                "asset_name": "ImageServer-3.6.30.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-ImageServer/releases/download/3.6.30/ImageServer-3.6.30.zip",
+                "downloads": 7,
+                "id": 1076527404,
+                "omeka_version_constraint": "^3.1 || ^4.0",
+                "tag_name": "3.6.30",
+                "version": "3.6.30"
             }
         }
     },
@@ -36101,16 +36653,16 @@
         "latest_version": "0.0.0",
         "owner": "ateeducacion",
         "registered": "2025-10-02T17:38:38Z",
-        "releases_checked": "2026-12-10T23:00:02Z",
+        "releases_checked": "2026-12-13T12:07:23Z",
         "repo": "omeka-s-Impersonate",
         "type": "s_module",
         "versions": {
             "0.0.0": {
                 "addon_id": 3359800322,
-                "asset_id": 2826403339,
-                "asset_name": "HEAD.zip",
+                "asset_id": 867162840,
+                "asset_name": "Impersonate-1.0.7.zip",
                 "created": "",
-                "download_url": "https://github.com/ateeducacion/omeka-s-Impersonate/archive/HEAD.zip",
+                "download_url": "https://github.com/ateeducacion/omeka-s-Impersonate/releases/download/1.0.7/Impersonate-1.0.7.zip",
                 "downloads": 0,
                 "id": 1873107041,
                 "omeka_version_constraint": "^4.0.0",
@@ -36188,6 +36740,30 @@
                 "omeka_version_constraint": "^3.0.0 || ^4.0.0",
                 "tag_name": "1.0.5",
                 "version": "1.0.5"
+            },
+            "1.0.6": {
+                "addon_id": 3359800322,
+                "asset_id": 2512132540,
+                "asset_name": "Impersonate-1.0.6.zip",
+                "created": "2026-12-13T09:35:22Z",
+                "download_url": "https://github.com/ateeducacion/omeka-s-Impersonate/releases/download/1.0.6/Impersonate-1.0.6.zip",
+                "downloads": 2,
+                "id": 3148272868,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "1.0.6",
+                "version": "1.0.6"
+            },
+            "1.0.7": {
+                "addon_id": 3359800322,
+                "asset_id": 867162840,
+                "asset_name": "Impersonate-1.0.7.zip",
+                "created": "2026-12-13T12:06:20Z",
+                "download_url": "https://github.com/ateeducacion/omeka-s-Impersonate/releases/download/1.0.7/Impersonate-1.0.7.zip",
+                "downloads": 2,
+                "id": 3433161842,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "1.0.7",
+                "version": "1.0.7"
             }
         }
     },
@@ -36809,7 +37385,7 @@
         "latest_version": "1.0.5",
         "owner": "ateeducacion",
         "registered": "2025-04-02T09:30:20Z",
-        "releases_checked": "2026-10-16T12:07:09Z",
+        "releases_checked": "2026-12-13T12:13:55Z",
         "repo": "omeka-s-IsolatedSites",
         "type": "s_module",
         "versions": {
@@ -36920,6 +37496,18 @@
                 "omeka_version_constraint": "^3.0.0 || ^4.0.0",
                 "tag_name": "1.0.8",
                 "version": "1.0.8"
+            },
+            "1.0.9": {
+                "addon_id": 2736877388,
+                "asset_id": 449497632,
+                "asset_name": "IsolatedSites-1.0.9.zip",
+                "created": "2026-12-13T12:10:58Z",
+                "download_url": "https://github.com/ateeducacion/omeka-s-IsolatedSites/releases/download/1.0.9/IsolatedSites-1.0.9.zip",
+                "downloads": 4,
+                "id": 787017336,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "1.0.9",
+                "version": "1.0.9"
             }
         }
     },
@@ -37766,10 +38354,10 @@
     "IwacSearch": {
         "dirname": "IwacSearch",
         "id": 4212689555,
-        "latest_version": "3.33.2",
+        "latest_version": "3.34.0",
         "owner": "fmadore",
         "registered": "2026-04-20T05:38:27Z",
-        "releases_checked": "2026-12-10T08:08:36Z",
+        "releases_checked": "2026-12-16T11:59:03Z",
         "repo": "IwacSearch",
         "type": "s_module",
         "versions": {
@@ -38432,6 +39020,30 @@
                 "omeka_version_constraint": "^4.2.1",
                 "tag_name": "v3.33.2",
                 "version": "3.33.2"
+            },
+            "3.33.3": {
+                "addon_id": 4212689555,
+                "asset_id": 626320119,
+                "asset_name": "IwacSearch-v3.33.3.zip",
+                "created": "2026-12-15T11:05:25Z",
+                "download_url": "https://github.com/fmadore/IwacSearch/releases/download/v3.33.3/IwacSearch-v3.33.3.zip",
+                "downloads": 2,
+                "id": 2889173945,
+                "omeka_version_constraint": "^4.2.1",
+                "tag_name": "v3.33.3",
+                "version": "3.33.3"
+            },
+            "3.34.0": {
+                "addon_id": 4212689555,
+                "asset_id": 663647399,
+                "asset_name": "IwacSearch-v3.34.0.zip",
+                "created": "2026-12-16T10:15:33Z",
+                "download_url": "https://github.com/fmadore/IwacSearch/releases/download/v3.34.0/IwacSearch-v3.34.0.zip",
+                "downloads": 3,
+                "id": 812846214,
+                "omeka_version_constraint": "^4.2.1",
+                "tag_name": "v3.34.0",
+                "version": "3.34.0"
             }
         }
     },
@@ -38486,10 +39098,10 @@
     "Job Queue": {
         "dirname": "JobQueue",
         "id": 3139130343,
-        "latest_version": "3.4.1",
+        "latest_version": "3.4.2",
         "owner": "Daniel-KM",
         "registered": "2026-11-13T19:07:07.223Z",
-        "releases_checked": "2026-12-01T07:35:49.772Z",
+        "releases_checked": "2026-12-14T15:12:46.203Z",
         "repo": "Omeka-S-module-JobQueue",
         "type": "s_module",
         "versions": {
@@ -38516,6 +39128,18 @@
                 "omeka_version_constraint": "^4.0.0",
                 "tag_name": "3.4.1",
                 "version": "3.4.1"
+            },
+            "3.4.2": {
+                "addon_id": 3139130343,
+                "asset_id": 3406452697,
+                "asset_name": "JobQueue-3.4.2.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-JobQueue/releases/download/3.4.2/JobQueue-3.4.2.zip",
+                "downloads": 57,
+                "id": 4111814597,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "3.4.2",
+                "version": "3.4.2"
             }
         }
     },
@@ -39050,10 +39674,10 @@
     "Landing Block": {
         "dirname": "LandingBlock",
         "id": 564145687,
-        "latest_version": "2.0.0",
+        "latest_version": "2.0.1",
         "owner": "university-of-dayton-libraries",
         "registered": "2025-12-09T19:49:13.012Z",
-        "releases_checked": "2026-12-04T19:23:47.646Z",
+        "releases_checked": "2026-12-14T19:19:13.478Z",
         "repo": "omeka-s-landing-block",
         "type": "s_module",
         "versions": {
@@ -39080,6 +39704,18 @@
                 "omeka_version_constraint": "~4.2.0",
                 "tag_name": "v2.0.0",
                 "version": "2.0.0"
+            },
+            "2.0.1": {
+                "addon_id": 564145687,
+                "asset_id": 3462738941,
+                "asset_name": "omeka-s-landing-block-v2.0.1.zip",
+                "created": "2026-12-14T19:23:30.868Z",
+                "download_url": "https://gitlab.com/university-of-dayton-libraries/omeka-s-landing-block/-/archive/v2.0.1/omeka-s-landing-block-v2.0.1.zip",
+                "downloads": 0,
+                "id": 3663456020,
+                "omeka_version_constraint": "~4.2.0",
+                "tag_name": "v2.0.1",
+                "version": "2.0.1"
             }
         }
     },
@@ -39506,10 +40142,10 @@
     "Lockout": {
         "dirname": "Lockout",
         "id": 3066585922,
-        "latest_version": "3.4.8",
+        "latest_version": "3.4.9",
         "owner": "Daniel-KM",
         "registered": "2017-06-08T10:19:00Z",
-        "releases_checked": "2026-11-13T19:07:17Z",
+        "releases_checked": "2026-12-16T12:37:39Z",
         "repo": "Omeka-S-module-Lockout",
         "type": "s_module",
         "versions": {
@@ -39596,16 +40232,28 @@
                 "omeka_version_constraint": "^4.0.0",
                 "tag_name": "3.4.8",
                 "version": "3.4.8"
+            },
+            "3.4.9": {
+                "addon_id": 3066585922,
+                "asset_id": 1009689006,
+                "asset_name": "Lockout-3.4.9.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-Lockout/releases/download/3.4.9/Lockout-3.4.9.zip",
+                "downloads": 1,
+                "id": 1272383791,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "3.4.9",
+                "version": "3.4.9"
             }
         }
     },
     "Log": {
         "dirname": "Log",
         "id": 4283011383,
-        "latest_version": "3.4.45",
+        "latest_version": "3.4.46",
         "owner": "Daniel-KM",
         "registered": "2018-01-08T06:43:53Z",
-        "releases_checked": "2026-11-24T08:04:40Z",
+        "releases_checked": "2026-12-16T12:14:55Z",
         "repo": "Omeka-S-module-Log",
         "type": "s_module",
         "versions": {
@@ -40364,6 +41012,18 @@
                 "omeka_version_constraint": "^4.0.0",
                 "tag_name": "3.4.45",
                 "version": "3.4.45"
+            },
+            "3.4.46": {
+                "addon_id": 4283011383,
+                "asset_id": 2020770466,
+                "asset_name": "Log-3.4.46.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-Log/releases/download/3.4.46/Log-3.4.46.zip",
+                "downloads": 1,
+                "id": 3013026288,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "3.4.46",
+                "version": "3.4.46"
             }
         }
     },
@@ -41195,6 +41855,30 @@
             }
         }
     },
+    "Mapping_Daniel-KM": {
+        "dirname": "Mapping",
+        "id": 125370842,
+        "latest_version": "2.5.0-beta",
+        "owner": "Daniel-KM",
+        "registered": "2020-08-23T14:25:25.345Z",
+        "releases_checked": "",
+        "repo": "Omeka-S-module-Mapping",
+        "type": "s_module",
+        "versions": {
+            "2.5.0-beta": {
+                "addon_id": 125370842,
+                "asset_id": 2116104736,
+                "asset_name": "Omeka-S-module-Mapping-HEAD.zip",
+                "created": "",
+                "download_url": "https://gitlab.com/Daniel-KM/Omeka-S-module-Mapping/-/archive/HEAD/Omeka-S-module-Mapping-HEAD.zip",
+                "downloads": 0,
+                "id": 1489694622,
+                "omeka_version_constraint": "^4.1.1",
+                "tag_name": "2.5.0-beta",
+                "version": "2.5.0-beta"
+            }
+        }
+    },
     "MarcXml Export": {
         "dirname": "MarcXmlExport",
         "id": 2013416445,
@@ -41522,10 +42206,10 @@
     "Menu": {
         "dirname": "Menu",
         "id": 292895239,
-        "latest_version": "3.4.18",
+        "latest_version": "3.4.19",
         "owner": "Daniel-KM",
         "registered": "2021-10-21T07:50:33.373Z",
-        "releases_checked": "2026-11-24T09:29:14.049Z",
+        "releases_checked": "2026-12-14T15:12:48.516Z",
         "repo": "Omeka-S-module-Menu",
         "type": "s_module",
         "versions": {
@@ -41756,6 +42440,18 @@
                 "omeka_version_constraint": "^4.0.0",
                 "tag_name": "3.4.18",
                 "version": "3.4.18"
+            },
+            "3.4.19": {
+                "addon_id": 292895239,
+                "asset_id": 4088401617,
+                "asset_name": "Menu-3.4.19.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-Menu/releases/download/3.4.19/Menu-3.4.19.zip",
+                "downloads": 12,
+                "id": 92601120,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "3.4.19",
+                "version": "3.4.19"
             }
         }
     },
@@ -42206,10 +42902,10 @@
     "Mirador Viewer": {
         "dirname": "Mirador",
         "id": 65572157,
-        "latest_version": "3.4.18",
+        "latest_version": "3.4.19-p4.3.0",
         "owner": "Daniel-KM",
         "registered": "2019-01-15T21:51:47Z",
-        "releases_checked": "2026-11-13T19:07:16Z",
+        "releases_checked": "2026-12-15T16:34:36Z",
         "repo": "Omeka-S-module-Mirador",
         "type": "s_module",
         "versions": {
@@ -42656,6 +43352,18 @@
                 "omeka_version_constraint": "^3.1 || ^4.0",
                 "tag_name": "3.4.18",
                 "version": "3.4.18"
+            },
+            "3.4.19-p4.3.0": {
+                "addon_id": 65572157,
+                "asset_id": 1608415368,
+                "asset_name": "Mirador-3.4.19-p4.3.0.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-Mirador/releases/download/3.4.19-p4.3.0/Mirador-3.4.19-p4.3.0.zip",
+                "downloads": 3,
+                "id": 1262778892,
+                "omeka_version_constraint": "^3.1 || ^4.0",
+                "tag_name": "3.4.19-p4.3.0",
+                "version": "3.4.19-p4.3.0"
             }
         }
     },
@@ -42821,7 +43529,7 @@
         "latest_version": "0.0.0",
         "owner": "ateeducacion",
         "registered": "2025-04-07T11:36:19Z",
-        "releases_checked": "2026-12-10T22:33:58Z",
+        "releases_checked": "2026-12-13T10:33:26Z",
         "repo": "omeka-s-ModuleTemplate",
         "type": "s_module",
         "versions": {
@@ -44258,10 +44966,10 @@
     "No Empty Session": {
         "dirname": "NoEmptySession",
         "id": 2936440287,
-        "latest_version": "3.4.0",
+        "latest_version": "3.4.1",
         "owner": "Daniel-KM",
         "registered": "2026-11-23T09:50:32.500Z",
-        "releases_checked": "2026-11-23T14:07:44.817Z",
+        "releases_checked": "2026-12-14T15:12:44.374Z",
         "repo": "Omeka-S-module-NoEmptySession",
         "type": "s_module",
         "versions": {
@@ -44276,6 +44984,18 @@
                 "omeka_version_constraint": "^4.0.0",
                 "tag_name": "3.4.0",
                 "version": "3.4.0"
+            },
+            "3.4.1": {
+                "addon_id": 2936440287,
+                "asset_id": 1175558113,
+                "asset_name": "NoEmptySession-3.4.1.zip",
+                "created": "2026-12-14T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-NoEmptySession/releases/download/3.4.1/NoEmptySession-3.4.1.zip",
+                "downloads": 74,
+                "id": 797888976,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "3.4.1",
+                "version": "3.4.1"
             }
         }
     },
@@ -45497,7 +46217,7 @@
         "latest_version": "0.0.0",
         "owner": "ateeducacion",
         "registered": "2026-06-12T08:02:37Z",
-        "releases_checked": "2026-12-11T12:00:27Z",
+        "releases_checked": "2026-12-16T13:32:00Z",
         "repo": "omeka-s-OERManager",
         "type": "s_module",
         "versions": {
@@ -46793,7 +47513,7 @@
         "latest_version": "26.12.0",
         "owner": "biblibre",
         "registered": "2026-09-15T07:57:28Z",
-        "releases_checked": "2026-10-09T12:05:16Z",
+        "releases_checked": "2026-12-11T13:16:01Z",
         "repo": "omeka-s-module-Omekalia",
         "type": "s_module",
         "versions": {
@@ -46991,14 +47711,14 @@
             },
             "26.12.0": {
                 "addon_id": 2633411946,
-                "asset_id": 1794758663,
-                "asset_name": "HEAD.zip",
+                "asset_id": 171815319,
+                "asset_name": "v26.12.0.zip",
                 "created": "",
-                "download_url": "https://github.com/biblibre/omeka-s-module-Omekalia/archive/HEAD.zip",
+                "download_url": "https://github.com/biblibre/omeka-s-module-Omekalia/archive/refs/tags/v26.12.0.zip",
                 "downloads": 0,
                 "id": 681369590,
                 "omeka_version_constraint": "^4.2.0",
-                "tag_name": "26.12.0",
+                "tag_name": "v26.12.0",
                 "version": "26.12.0"
             }
         }
@@ -47873,7 +48593,7 @@
         "latest_version": "0.1.0",
         "owner": "ateeducacion",
         "registered": "2025-07-10T07:51:16Z",
-        "releases_checked": "2026-12-10T23:16:12Z",
+        "releases_checked": "2026-12-13T10:51:59Z",
         "repo": "omeka-s-CorporateImage",
         "type": "s_module",
         "versions": {
@@ -55106,10 +55826,10 @@
     "Single Sign-On": {
         "dirname": "SingleSignOn",
         "id": 3591327338,
-        "latest_version": "3.4.30",
+        "latest_version": "3.4.31",
         "owner": "Daniel-KM",
         "registered": "2023-02-06T15:30:20.631Z",
-        "releases_checked": "2026-11-03T12:14:41.332Z",
+        "releases_checked": "2026-12-16T08:37:48.024Z",
         "repo": "Omeka-S-module-SingleSignOn",
         "type": "s_module",
         "versions": {
@@ -55436,6 +56156,18 @@
                 "omeka_version_constraint": "^4.1.0",
                 "tag_name": "3.4.30",
                 "version": "3.4.30"
+            },
+            "3.4.31": {
+                "addon_id": 3591327338,
+                "asset_id": 3835384154,
+                "asset_name": "SingleSignOn-3.4.31.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-SingleSignOn/releases/download/3.4.31/SingleSignOn-3.4.31.zip",
+                "downloads": 15,
+                "id": 445796121,
+                "omeka_version_constraint": "^4.1.0",
+                "tag_name": "3.4.31",
+                "version": "3.4.31"
             }
         }
     },
@@ -57209,7 +57941,7 @@
         "latest_version": "4.2.1",
         "owner": "UIUCLibrary",
         "registered": "2021-05-10T15:55:50Z",
-        "releases_checked": "2026-09-16T15:51:52Z",
+        "releases_checked": "2026-12-03T22:24:50Z",
         "repo": "teams",
         "type": "s_module",
         "versions": {
@@ -58085,7 +58817,7 @@
         "latest_version": "0.0.0",
         "owner": "ateeducacion",
         "registered": "2025-04-01T00:11:49Z",
-        "releases_checked": "2026-12-10T22:35:09Z",
+        "releases_checked": "2026-12-13T10:52:41Z",
         "repo": "omeka-s-ThreeDViewer",
         "type": "s_module",
         "versions": {
@@ -59030,10 +59762,10 @@
     "Two-Factor Authentification": {
         "dirname": "TwoFactorAuth",
         "id": 2185006099,
-        "latest_version": "3.4.7",
+        "latest_version": "3.4.8",
         "owner": "Daniel-KM",
         "registered": "2024-12-23T15:39:04.941Z",
-        "releases_checked": "2026-11-24T08:04:35.007Z",
+        "releases_checked": "2026-12-16T12:37:32.835Z",
         "repo": "Omeka-S-module-TwoFactorAuth",
         "type": "s_module",
         "versions": {
@@ -59120,6 +59852,18 @@
                 "omeka_version_constraint": "^4.0.0",
                 "tag_name": "3.4.7",
                 "version": "3.4.7"
+            },
+            "3.4.8": {
+                "addon_id": 2185006099,
+                "asset_id": 4095907052,
+                "asset_name": "TwoFactorAuth-3.4.8.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-TwoFactorAuth/releases/download/3.4.8/TwoFactorAuth-3.4.8.zip",
+                "downloads": 1,
+                "id": 1737201967,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "3.4.8",
+                "version": "3.4.8"
             }
         }
     },
@@ -59485,10 +60229,10 @@
     "Universal Viewer": {
         "dirname": "UniversalViewer",
         "id": 2276322528,
-        "latest_version": "3.6.17-p4.4.4",
+        "latest_version": "3.6.18-p4.4.4",
         "owner": "Daniel-KM",
         "registered": "2017-02-23T20:39:20Z",
-        "releases_checked": "2026-11-13T19:07:17Z",
+        "releases_checked": "2026-12-15T16:32:20Z",
         "repo": "Omeka-S-module-UniversalViewer",
         "type": "s_module",
         "versions": {
@@ -59779,6 +60523,18 @@
                 "omeka_version_constraint": "^3.1 || ^4.0",
                 "tag_name": "3.6.17-p4.4.4",
                 "version": "3.6.17-p4.4.4"
+            },
+            "3.6.18-p4.4.4": {
+                "addon_id": 2276322528,
+                "asset_id": 678512460,
+                "asset_name": "UniversalViewer-3.6.18-p4.4.4.zip",
+                "created": "2026-12-07T00:00:00Z",
+                "download_url": "https://github.com/Daniel-KM/Omeka-S-module-UniversalViewer/releases/download/3.6.18-p4.4.4/UniversalViewer-3.6.18-p4.4.4.zip",
+                "downloads": 7,
+                "id": 1814664209,
+                "omeka_version_constraint": "^3.1 || ^4.0",
+                "tag_name": "3.6.18-p4.4.4",
+                "version": "3.6.18-p4.4.4"
             }
         }
     },
@@ -61636,7 +62392,7 @@
         "latest_version": "0.0.0",
         "owner": "ateeducacion",
         "registered": "2026-02-21T09:44:59Z",
-        "releases_checked": "2026-12-10T22:34:26Z",
+        "releases_checked": "2026-12-13T10:52:52Z",
         "repo": "omeka-s-WebMCP",
         "type": "s_module",
         "versions": {
@@ -63091,6 +63847,30 @@
                 "omeka_version_constraint": "",
                 "tag_name": "v1.12.1",
                 "version": "1.12.1"
+            }
+        }
+    },
+    "security.txt": {
+        "dirname": "SecurityTxt",
+        "id": 348604911,
+        "latest_version": "1.0.0",
+        "owner": "ello-lithuania",
+        "registered": "2026-12-13T05:43:53Z",
+        "releases_checked": "2026-12-13T05:48:26Z",
+        "repo": "Omeka-S-module-SecurityTxt",
+        "type": "s_module",
+        "versions": {
+            "1.0.0": {
+                "addon_id": 348604911,
+                "asset_id": 3604605868,
+                "asset_name": "SecurityTxt-1.0.0.zip",
+                "created": "2026-12-13T05:42:18Z",
+                "download_url": "https://github.com/ello-lithuania/Omeka-S-module-SecurityTxt/releases/download/1.0.0/SecurityTxt-1.0.0.zip",
+                "downloads": 3,
+                "id": 997659653,
+                "omeka_version_constraint": "^4.0.0",
+                "tag_name": "1.0.0",
+                "version": "1.0.0"
             }
         }
     },

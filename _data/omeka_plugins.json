@@ -6697,10 +6697,10 @@
     "Curatescape SEO": {
         "dirname": "CuratescapeSeo",
         "id": 2852428937,
-        "latest_version": "1.1",
+        "latest_version": "1.1.1",
         "owner": "CPHDH",
         "registered": "2025-11-26T19:16:36Z",
-        "releases_checked": "2026-12-09T18:17:26Z",
+        "releases_checked": "2026-12-15T21:08:22Z",
         "repo": "CuratescapeSeo",
         "type": "classic_plugin",
         "versions": {
@@ -6734,21 +6734,33 @@
                 "asset_name": "CuratescapeSeo-1.1.zip",
                 "created": "2026-12-09T18:17:25Z",
                 "download_url": "https://github.com/CPHDH/CuratescapeSeo/releases/download/1.1/CuratescapeSeo-1.1.zip",
-                "downloads": 5,
+                "downloads": 12,
                 "id": 4287602186,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "3.2",
                 "tag_name": "1.1",
                 "version": "1.1"
+            },
+            "1.1.1": {
+                "addon_id": 2852428937,
+                "asset_id": 1814885693,
+                "asset_name": "CuratescapeSeo-1.1.1.zip",
+                "created": "2026-12-15T21:08:20Z",
+                "download_url": "https://github.com/CPHDH/CuratescapeSeo/releases/download/1.1.1/CuratescapeSeo-1.1.1.zip",
+                "downloads": 2,
+                "id": 4133008047,
+                "omeka_version_constraint": "",
+                "tag_name": "1.1.1",
+                "version": "1.1.1"
             }
         }
     },
     "Curatescape Stories & Tours": {
         "dirname": "Curatescape",
         "id": 3638797789,
-        "latest_version": "1.0.15",
+        "latest_version": "1.1",
         "owner": "CPHDH",
         "registered": "2012-02-29T22:18:49Z",
-        "releases_checked": "2026-12-04T20:37:04Z",
+        "releases_checked": "2026-12-15T21:21:53Z",
         "repo": "Curatescape",
         "type": "classic_plugin",
         "versions": {
@@ -6938,11 +6950,23 @@
                 "asset_name": "Curatescape-1.0.15.zip",
                 "created": "2026-12-04T20:37:03Z",
                 "download_url": "https://github.com/CPHDH/Curatescape/releases/download/1.0.15/Curatescape-1.0.15.zip",
-                "downloads": 7,
+                "downloads": 14,
                 "id": 4224522715,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "3.1.2",
                 "tag_name": "1.0.15",
                 "version": "1.0.15"
+            },
+            "1.1": {
+                "addon_id": 3638797789,
+                "asset_id": 1218783413,
+                "asset_name": "Curatescape-1.1.zip",
+                "created": "2026-12-15T21:21:52Z",
+                "download_url": "https://github.com/CPHDH/Curatescape/releases/download/1.1/Curatescape-1.1.zip",
+                "downloads": 2,
+                "id": 2692647973,
+                "omeka_version_constraint": "",
+                "tag_name": "1.1",
+                "version": "1.1"
             }
         }
     },
@@ -10996,7 +11020,7 @@
         "latest_version": "4.0",
         "owner": "omeka",
         "registered": "2011-07-06T13:31:13Z",
-        "releases_checked": "2026-12-11T19:23:55Z",
+        "releases_checked": "2026-12-15T20:13:06Z",
         "repo": "plugin-Geolocation",
         "type": "classic_plugin",
         "versions": {
@@ -19586,7 +19610,7 @@
         "latest_version": "1.2",
         "owner": "zerocrates",
         "registered": "2014-10-02T00:07:44Z",
-        "releases_checked": "2026-12-12T05:21:55Z",
+        "releases_checked": "2026-12-15T21:08:13Z",
         "repo": "PdfEmbed",
         "type": "classic_plugin",
         "versions": {
@@ -19620,7 +19644,7 @@
                 "asset_name": "PdfEmbed-1.2.zip",
                 "created": "2024-05-23T19:38:33Z",
                 "download_url": "https://github.com/zerocrates/PdfEmbed/releases/download/v1.2/PdfEmbed-1.2.zip",
-                "downloads": 1040,
+                "downloads": 1042,
                 "id": 2464721104,
                 "omeka_version_constraint": "",
                 "tag_name": "v1.2",

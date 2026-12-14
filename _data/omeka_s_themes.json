@@ -206,10 +206,10 @@
     "Africa Multiple — DRE": {
         "dirname": "DRE",
         "id": 3162324479,
-        "latest_version": "2.64.0",
+        "latest_version": "2.64.1",
         "owner": "AM-Digital-Research-Environment",
         "registered": "2026-05-29T05:43:43Z",
-        "releases_checked": "2026-12-11T19:32:23Z",
+        "releases_checked": "2026-12-15T05:07:01Z",
         "repo": "DRE-theme",
         "type": "s_theme",
         "versions": {
@@ -939,11 +939,23 @@
                 "asset_name": "DRE-theme.zip",
                 "created": "2026-12-11T19:32:21Z",
                 "download_url": "https://github.com/AM-Digital-Research-Environment/DRE-theme/releases/download/v2.64.0/DRE-theme.zip",
-                "downloads": 4,
+                "downloads": 30,
                 "id": 4106070064,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "^4.2.1",
                 "tag_name": "v2.64.0",
                 "version": "2.64.0"
+            },
+            "2.64.1": {
+                "addon_id": 3162324479,
+                "asset_id": 532006286,
+                "asset_name": "DRE-theme.zip",
+                "created": "2026-12-15T05:06:50Z",
+                "download_url": "https://github.com/AM-Digital-Research-Environment/DRE-theme/releases/download/v2.64.1/DRE-theme.zip",
+                "downloads": 9,
+                "id": 2210044070,
+                "omeka_version_constraint": "",
+                "tag_name": "v2.64.1",
+                "version": "2.64.1"
             }
         }
     },
@@ -1877,7 +1889,7 @@
         "latest_version": "5.0.0",
         "owner": "C-Dash",
         "registered": "2025-04-14T19:07:00Z",
-        "releases_checked": "2026-12-10T17:00:46Z",
+        "releases_checked": "2026-12-14T07:33:01Z",
         "repo": "cdash-theme",
         "type": "s_theme",
         "versions": {
@@ -2441,7 +2453,7 @@
         "latest_version": "3.4.7-condornum",
         "owner": "Daniel-KM",
         "registered": "2022-06-28T11:21:37.352Z",
-        "releases_checked": "2026-11-25T16:21:39.171Z",
+        "releases_checked": "2026-12-14T14:47:32.343Z",
         "repo": "Omeka-S-theme-Condorcet",
         "type": "s_theme",
         "versions": {
@@ -2521,7 +2533,7 @@
                 "addon_id": 2152866052,
                 "asset_id": 1101463236,
                 "asset_name": "Omeka-S-theme-Condorcet-3.4.7-condorcet.zip",
-                "created": "2026-11-02T00:00:00.000+00:00",
+                "created": "2026-11-23T00:00:00.000+00:00",
                 "download_url": "https://gitlab.com/Daniel-KM/Omeka-S-theme-Condorcet/-/archive/3.4.7-condorcet/Omeka-S-theme-Condorcet-3.4.7-condorcet.zip",
                 "downloads": 0,
                 "id": 59105286,
@@ -2531,15 +2543,51 @@
             },
             "3.4.7-condornum": {
                 "addon_id": 2152866052,
-                "asset_id": 994677518,
-                "asset_name": "Omeka-S-theme-Condorcet-HEAD.zip",
-                "created": "",
-                "download_url": "https://gitlab.com/Daniel-KM/Omeka-S-theme-Condorcet/-/archive/HEAD/Omeka-S-theme-Condorcet-HEAD.zip",
+                "asset_id": 3010487783,
+                "asset_name": "Omeka-S-theme-Condorcet-3.4.7-condornum.zip",
+                "created": "2026-11-23T00:00:00.000+00:00",
+                "download_url": "https://gitlab.com/Daniel-KM/Omeka-S-theme-Condorcet/-/archive/3.4.7-condornum/Omeka-S-theme-Condorcet-3.4.7-condornum.zip",
                 "downloads": 0,
                 "id": 636799428,
                 "omeka_version_constraint": "",
                 "tag_name": "3.4.7-condornum",
                 "version": "3.4.7-condornum"
+            },
+            "3.4.7-vercors": {
+                "addon_id": 2152866052,
+                "asset_id": 2962261890,
+                "asset_name": "Omeka-S-theme-Condorcet-3.4.7-vercors.zip",
+                "created": "2026-11-23T00:00:00.000+00:00",
+                "download_url": "https://gitlab.com/Daniel-KM/Omeka-S-theme-Condorcet/-/archive/3.4.7-vercors/Omeka-S-theme-Condorcet-3.4.7-vercors.zip",
+                "downloads": 0,
+                "id": 3589911350,
+                "omeka_version_constraint": "",
+                "tag_name": "3.4.7-vercors",
+                "version": "3.4.7-vercors"
+            },
+            "3.4.7-vercorsnum": {
+                "addon_id": 2152866052,
+                "asset_id": 1534476917,
+                "asset_name": "Omeka-S-theme-Condorcet-3.4.7-vercorsnum.zip",
+                "created": "2026-11-23T00:00:00.000+00:00",
+                "download_url": "https://gitlab.com/Daniel-KM/Omeka-S-theme-Condorcet/-/archive/3.4.7-vercorsnum/Omeka-S-theme-Condorcet-3.4.7-vercorsnum.zip",
+                "downloads": 0,
+                "id": 4146889050,
+                "omeka_version_constraint": "",
+                "tag_name": "3.4.7-vercorsnum",
+                "version": "3.4.7-vercorsnum"
+            },
+            "3.4.7": {
+                "addon_id": 2152866052,
+                "asset_id": 3998816524,
+                "asset_name": "Omeka-S-theme-Condorcet-3.4.7.zip",
+                "created": "2026-11-23T00:00:00.000+00:00",
+                "download_url": "https://gitlab.com/Daniel-KM/Omeka-S-theme-Condorcet/-/archive/3.4.7/Omeka-S-theme-Condorcet-3.4.7.zip",
+                "downloads": 0,
+                "id": 2259423157,
+                "omeka_version_constraint": "",
+                "tag_name": "3.4.7",
+                "version": "3.4.7"
             }
         }
     },
@@ -4553,7 +4601,7 @@
         "latest_version": "1.5.4",
         "owner": "omeka-s-themes",
         "registered": "2019-06-10T18:17:57Z",
-        "releases_checked": "2026-10-20T17:43:32Z",
+        "releases_checked": "2026-12-15T23:32:29Z",
         "repo": "foundation",
         "type": "s_theme",
         "versions": {
@@ -4803,7 +4851,7 @@
                 "asset_name": "foundation-1.5.4.zip",
                 "created": "2026-05-12T14:52:54Z",
                 "download_url": "https://github.com/omeka-s-themes/foundation/releases/download/v1.5.4/foundation-1.5.4.zip",
-                "downloads": 669,
+                "downloads": 900,
                 "id": 3472813031,
                 "omeka_version_constraint": "",
                 "tag_name": "v1.5.4",
@@ -4817,10 +4865,22 @@
         "latest_version": "1.5.3",
         "owner": "DigitalHDev",
         "registered": "2026-06-18T17:45:02Z",
-        "releases_checked": "2026-08-30T13:45:42Z",
+        "releases_checked": "2026-12-16T18:54:15Z",
         "repo": "omeka-foundation-theme",
         "type": "s_theme",
         "versions": {
+            "Intermediate_August-2016": {
+                "addon_id": 3029507621,
+                "asset_id": 1916663703,
+                "asset_name": "Intermediate_August-2016.zip",
+                "created": "2026-08-30T13:45:36Z",
+                "download_url": "https://github.com/DigitalHDev/omeka-foundation-theme/archive/refs/tags/Intermediate_August-2016.zip",
+                "downloads": 0,
+                "id": 2659670250,
+                "omeka_version_constraint": "^4.1.0",
+                "tag_name": "Intermediate_August-2016",
+                "version": "Intermediate_August-2016"
+            },
             "1.5.3": {
                 "addon_id": 3029507621,
                 "asset_id": 3990154094,
@@ -5210,10 +5270,10 @@
     "IWAC": {
         "dirname": "IWAC",
         "id": 4212721562,
-        "latest_version": "2.44.0",
+        "latest_version": "2.45.1",
         "owner": "fmadore",
         "registered": "2025-12-13T08:41:00Z",
-        "releases_checked": "2026-12-11T14:23:53Z",
+        "releases_checked": "2026-12-16T11:57:20Z",
         "repo": "IWAC-theme",
         "type": "s_theme",
         "versions": {
@@ -6065,9 +6125,33 @@
                 "download_url": "https://github.com/fmadore/IWAC-theme/releases/download/v2.44.0/IWAC-theme-v2.44.0.zip",
                 "downloads": 4,
                 "id": 3637641959,
-                "omeka_version_constraint": "",
+                "omeka_version_constraint": "^4.2.1",
                 "tag_name": "v2.44.0",
                 "version": "2.44.0"
+            },
+            "2.45.0": {
+                "addon_id": 4212721562,
+                "asset_id": 3732343183,
+                "asset_name": "IWAC-theme-v2.45.0.zip",
+                "created": "2026-12-15T14:30:16Z",
+                "download_url": "https://github.com/fmadore/IWAC-theme/releases/download/v2.45.0/IWAC-theme-v2.45.0.zip",
+                "downloads": 2,
+                "id": 3641731280,
+                "omeka_version_constraint": "^4.2.1",
+                "tag_name": "v2.45.0",
+                "version": "2.45.0"
+            },
+            "2.45.1": {
+                "addon_id": 4212721562,
+                "asset_id": 1647461656,
+                "asset_name": "IWAC-theme-v2.45.1.zip",
+                "created": "2026-12-16T11:49:59Z",
+                "download_url": "https://github.com/fmadore/IWAC-theme/releases/download/v2.45.1/IWAC-theme-v2.45.1.zip",
+                "downloads": 2,
+                "id": 2920765510,
+                "omeka_version_constraint": "",
+                "tag_name": "v2.45.1",
+                "version": "2.45.1"
             }
         }
     },
@@ -7769,7 +7853,7 @@
         "latest_version": "0.14.0",
         "owner": "ateeducacion",
         "registered": "2026-04-27T08:00:45Z",
-        "releases_checked": "2026-12-10T09:47:25Z",
+        "releases_checked": "2026-12-16T13:44:17Z",
         "repo": "omeka-s-theme-rea-ate",
         "type": "s_theme",
         "versions": {
