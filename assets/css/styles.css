@@ -54,12 +54,24 @@
         color: inherit;
         padding: 0;
     }
+    /* The label fills the cell, so the whole header cell sorts. */
     .sort {
         cursor: pointer;
         white-space: nowrap;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 0.25em;
+        margin: -0.5rem;
+        padding: 0.5rem;
+    }
+    .addon-stats-header .sort {
+        flex: 1 1 auto;
+        margin-right: 0;
+        padding-right: 0;
     }
     .sort::after {
-        content: " \21C5";
+        content: "\21C5";
         font-size: 0.8em;
         opacity: 0;
     }
@@ -67,12 +79,12 @@
         opacity: 0.5;
     }
     .sort.asc::after {
-        content: " \25B2";
+        content: "\25B2";
         font-size: 0.7em;
         opacity: 0.8;
     }
     .sort.desc::after {
-        content: " \25BC";
+        content: "\25BC";
         font-size: 0.7em;
         opacity: 0.8;
     }
