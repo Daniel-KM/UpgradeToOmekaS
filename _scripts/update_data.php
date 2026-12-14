@@ -780,7 +780,26 @@ class UpdateDataExtensions
         }
 
         $keys = [];
+        $total = count($rows);
+        $processed = 0;
+        $fetched = 0;
+        $startTime = microtime(true);
+        $progressInterval = max(1, min(10, (int) ($total / 20)));
+        $this->log(sprintf('[Json] Processing %d addons...', $total));
         foreach ($rows as $row) {
+            ++$processed;
+            if ($processed % $progressInterval === 0 || $processed === $total) {
+                $elapsed = microtime(true) - $startTime;
+                $this->log(sprintf(
+                    '[Json] %d/%d (%d%%) - %d releases fetched [step: %s elapsed, ~%s remaining]',
+                    $processed,
+                    $total,
+                    round($processed / $total * 100),
+                    $fetched,
+                    $this->formatTime($elapsed),
+                    $this->formatTime($elapsed / $processed * ($total - $processed))
+                ));
+            }
             $name = $get($row, 'Name');
             if ($name === '') {
                 continue;
@@ -885,6 +904,7 @@ class UpdateDataExtensions
             $isChanged = $lastUpdate === '' || $releasesChecked !== $lastUpdate;
             $isFetched = $isChanged && (count($versions) < $countVersions || $hasIncomplete);
             if ($isFetched) {
+                ++$fetched;
                 $releasesChecked = $lastUpdate;
                 foreach ($this->fetchAllReleases($fetchUrl) as $rel) {
                     $v = $rel['version'];
