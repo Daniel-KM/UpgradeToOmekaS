@@ -2378,6 +2378,13 @@ class UpdateDataExtensions
                     $mirrorStats['Stars'] = $response->star_count ?? 0;
                     $mirrorStats['Forks'] = $response->forks_count ?? 0;
                     $mirrorStats['Open issues'] = $response->open_issues_count ?? 0;
+                    // The totals too, else the open ones may exceed them.
+                    foreach (['Total issues', 'Open PRs', 'Total PRs'] as $field) {
+                        $value = $this->findData($mirrorUrl, strtolower($field));
+                        if ($value !== '' && $value !== null) {
+                            $mirrorStats[$field] = (int) $value;
+                        }
+                    }
                 }
             }
 
